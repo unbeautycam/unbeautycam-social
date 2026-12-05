@@ -85,43 +85,53 @@
     },
     {
       "id": "t009",
-      "status": "queued",
+      "status": "used",
       "keyword": "front camera distortion",
       "title": "Your Front Camera Is Lying to You: The Science of Lens Distortion",
       "angle": "Why noses look 30% bigger in selfies and what 'real' focal length is",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-05",
+      "slug": "your-front-camera-is-lying-to-you-the-science-of-lens-distortion"
     },
     {
       "id": "t010",
-      "status": "queued",
+      "status": "used",
       "keyword": "first date catfish story",
       "title": "I Showed Up to a First Date and Didn't Recognize Her",
       "angle": "A fictional but typical story of filter shock, and how both sides felt",
-      "intent": "story"
+      "intent": "story",
+      "usedAt": "2026-12-05",
+      "slug": "i-showed-up-to-a-first-date-and-didn-t-recognize-her"
     },
     {
       "id": "t011",
-      "status": "queued",
+      "status": "used",
       "keyword": "how beauty filters work",
       "title": "How Beauty Filters Actually Work: Face Meshes, Smoothing and Warping",
       "angle": "Technical explainer: the 468-point face mesh behind every filter",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-05",
+      "slug": "how-beauty-filters-actually-work-face-meshes-smoothing-and-warping"
     },
     {
       "id": "t012",
-      "status": "queued",
+      "status": "used",
       "keyword": "ai remove beauty filter",
       "title": "AI Can Now Remove Beauty Filters. Here's How It Works",
       "angle": "Explaining reconstruction models vs. simple 'reverse' tricks",
-      "intent": "transactional"
+      "intent": "transactional",
+      "usedAt": "2026-12-05",
+      "slug": "ai-can-now-remove-beauty-filters-here-s-how-it-works"
     },
     {
       "id": "t013",
-      "status": "queued",
+      "status": "used",
       "keyword": "filter addiction signs",
       "title": "5 Signs You Might Be Addicted to Beauty Filters",
       "angle": "Self-assessment with a compassionate, non-judgmental tone",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-05",
+      "slug": "5-signs-you-might-be-addicted-to-beauty-filters"
     },
     {
       "id": "t014",
@@ -913,6 +923,966 @@
       "keyword": "why we trust unfiltered content",
       "title": "Why Unfiltered Content Feels More Trustworthy",
       "angle": "Authenticity cues and parasocial trust research",
+      "intent": "informational"
+    },
+    {
+      "id": "t113",
+      "status": "queued",
+      "keyword": "selfie check before posting",
+      "title": "The 10-Second Check Before You Post a Selfie",
+      "angle": "A quick pre-post habit that catches heavy edits before they go public",
+      "intent": "informational"
+    },
+    {
+      "id": "t114",
+      "status": "queued",
+      "keyword": "why filtered faces feel familiar",
+      "title": "Why Filtered Faces Feel More Familiar Than Real Ones",
+      "angle": "Repetition and the mere-exposure effect applied to feed faces",
+      "intent": "informational"
+    },
+    {
+      "id": "t115",
+      "status": "queued",
+      "keyword": "group photo different faces",
+      "title": "Why Everyone Looks Different in the Same Group Photo",
+      "angle": "Lens perspective, distance from center, and who got the good angle",
+      "intent": "informational"
+    },
+    {
+      "id": "t116",
+      "status": "queued",
+      "keyword": "filter realism arms race",
+      "title": "The Filter Realism Arms Race: What Comes After Hyper-Real",
+      "angle": "How each generation of filters hides its own edits better",
+      "intent": "informational"
+    },
+    {
+      "id": "t117",
+      "status": "queued",
+      "keyword": "unfilter old selfie 2016",
+      "title": "What Un-Filtering a 2016 Selfie Reveals About Then and Now",
+      "angle": "A fictional first-person look back at an old heavily edited photo",
+      "intent": "story"
+    },
+    {
+      "id": "t118",
+      "status": "queued",
+      "keyword": "dating photo angle trick",
+      "title": "The Dating Photo Angle Trick Nobody Names Out Loud",
+      "angle": "Camera height and chin angle as the oldest honest-looking trick",
+      "intent": "informational"
+    },
+    {
+      "id": "t119",
+      "status": "queued",
+      "keyword": "ask for unfiltered photo politely",
+      "title": "How to Ask for an Unfiltered Photo Without Being Rude",
+      "angle": "Scripts for a low-pressure request that does not sound like an accusation",
+      "intent": "informational"
+    },
+    {
+      "id": "t120",
+      "status": "queued",
+      "keyword": "photo authenticity checklist",
+      "title": "A 5-Point Photo Authenticity Checklist",
+      "angle": "A pocket checklist for reading an image before you trust it",
+      "intent": "informational"
+    },
+    {
+      "id": "t121",
+      "status": "queued",
+      "keyword": "beauty mode on by default",
+      "title": "Why So Many Cameras Ship With Beauty Mode On by Default",
+      "angle": "The product decisions behind default smoothing and what it normalizes",
+      "intent": "informational"
+    },
+    {
+      "id": "t122",
+      "status": "queued",
+      "keyword": "skin smoothing what it removes",
+      "title": "What Skin Smoothing Quietly Removes From a Portrait",
+      "angle": "Texture, micro-contrast, and the small details that read as a person",
+      "intent": "informational"
+    },
+    {
+      "id": "t123",
+      "status": "queued",
+      "keyword": "eye enlargement filter ideal face",
+      "title": "The Eye-Enlargement Filter and the New Ideal Face",
+      "angle": "How a few pixels of scaling shift a whole beauty standard",
+      "intent": "informational"
+    },
+    {
+      "id": "t124",
+      "status": "queued",
+      "keyword": "jawline filter men",
+      "title": "Jawline Filters and the Quiet Rise of Male Face Editing",
+      "angle": "Male-targeted edits that rarely get discussed",
+      "intent": "informational"
+    },
+    {
+      "id": "t125",
+      "status": "queued",
+      "keyword": "filters and face memory",
+      "title": "How Filters Change the Way We Remember Our Own Faces",
+      "angle": "Autobiographical memory and the self-image we rehearse daily",
+      "intent": "informational"
+    },
+    {
+      "id": "t126",
+      "status": "queued",
+      "keyword": "photo as evidence trust",
+      "title": "Can You Trust a Photo as Evidence Anymore?",
+      "angle": "A media-literacy take on images as proof in everyday life",
+      "intent": "informational"
+    },
+    {
+      "id": "t127",
+      "status": "queued",
+      "keyword": "candid photo engagement",
+      "title": "Do Candid Photos Really Get Less Engagement?",
+      "angle": "Separating the claim from the algorithm and the sample size",
+      "intent": "informational"
+    },
+    {
+      "id": "t128",
+      "status": "queued",
+      "keyword": "sister unfiltered photo story",
+      "title": "My Sister Sent Me an Unfiltered Photo and I Did Not Know What to Say",
+      "angle": "A fictional family story about vulnerability and the right response",
+      "intent": "story"
+    },
+    {
+      "id": "t129",
+      "status": "queued",
+      "keyword": "ai face reconstruction without hype",
+      "title": "Explaining AI Face Reconstruction Without the Hype",
+      "angle": "Plain-language version of generative priors for curious readers",
+      "intent": "informational"
+    },
+    {
+      "id": "t130",
+      "status": "queued",
+      "keyword": "unfilter before judging dating photo",
+      "title": "Before You Judge a Dating Photo, Consider the Software",
+      "angle": "A charitable reading of profile pictures and why it helps",
+      "intent": "informational"
+    },
+    {
+      "id": "t131",
+      "status": "queued",
+      "keyword": "50mm vs 24mm portrait",
+      "title": "50mm vs 24mm: How Lens Choice Rewrites a Face",
+      "angle": "A concrete optics comparison with everyday examples",
+      "intent": "informational"
+    },
+    {
+      "id": "t132",
+      "status": "queued",
+      "keyword": "headshot vs real face",
+      "title": "Why Your Headshot Looks Nothing Like You on a Tuesday",
+      "angle": "The gap between a one-day performance and ordinary appearance",
+      "intent": "informational"
+    },
+    {
+      "id": "t133",
+      "status": "queued",
+      "keyword": "shared photo editing consent",
+      "title": "Who Gets to Decide How Edited a Shared Photo Is?",
+      "angle": "Group photos, tagging, and the etiquette of other people is faces",
+      "intent": "informational"
+    },
+    {
+      "id": "t134",
+      "status": "queued",
+      "keyword": "filter free workplace photos",
+      "title": "The Case for Filter-Free Profile Photos at Work",
+      "angle": "Professional contexts where a mismatch costs more than it gains",
+      "intent": "informational"
+    },
+    {
+      "id": "t135",
+      "status": "queued",
+      "keyword": "early beauty filter nostalgia",
+      "title": "Looking Back at the First Filters We Thought Looked Real",
+      "angle": "A short cultural retrospective on early smoothing tools",
+      "intent": "informational"
+    },
+    {
+      "id": "t136",
+      "status": "queued",
+      "keyword": "skeptics guide unfilter tools",
+      "title": "A Skeptics Guide to Un-Filter Tools",
+      "angle": "What to ask any reconstruction app before you believe its output",
+      "intent": "transactional"
+    },
+    {
+      "id": "t137",
+      "status": "queued",
+      "keyword": "compare filtered and honest photo",
+      "title": "How to Compare a Filtered Photo With an Honest One",
+      "angle": "A method for side-by-side comparison without jumping to conclusions",
+      "intent": "informational"
+    },
+    {
+      "id": "t138",
+      "status": "queued",
+      "keyword": "reunion profile photo story",
+      "title": "At the Reunion, Nobody Looked Like Their Profile Picture",
+      "angle": "A fictional reunion story about expectation and recognition",
+      "intent": "story"
+    },
+    {
+      "id": "t139",
+      "status": "queued",
+      "keyword": "ai guess looks more real",
+      "title": "When an AI Guess Looks More Real Than the Original",
+      "angle": "Why plausible outputs can feel more convincing than evidence",
+      "intent": "informational"
+    },
+    {
+      "id": "t140",
+      "status": "queued",
+      "keyword": "honest bio honest photos",
+      "title": "Honest Bios, Honest Photos: Do They Work Together?",
+      "angle": "Consistency across a dating profile as a trust signal",
+      "intent": "informational"
+    },
+    {
+      "id": "t141",
+      "status": "queued",
+      "keyword": "casual selfie editing routine",
+      "title": "The 6-Step Editing Routine Behind a Casual Selfie",
+      "angle": "How much work hides behind an effortless-looking image",
+      "intent": "informational"
+    },
+    {
+      "id": "t142",
+      "status": "queued",
+      "keyword": "face fatigue scrolling",
+      "title": "Face Fatigue: Why Scrolling Filters Leaves You Tired",
+      "angle": "The cognitive load of processing hundreds of near-identical faces",
+      "intent": "informational"
+    },
+    {
+      "id": "t143",
+      "status": "queued",
+      "keyword": "no makeup selfie ten years later",
+      "title": "The No-Makeup Selfie, Ten Years Later",
+      "angle": "How an authenticity trend aged into something more complicated",
+      "intent": "informational"
+    },
+    {
+      "id": "t144",
+      "status": "queued",
+      "keyword": "one window portrait lighting",
+      "title": "One Window, One Face: A Portrait Lighting Primer",
+      "angle": "A practical lesson in soft directional light with no gear",
+      "intent": "informational"
+    },
+    {
+      "id": "t145",
+      "status": "queued",
+      "keyword": "heavy filter field checklist",
+      "title": "A Field Checklist for Spotting Heavy Filter Use",
+      "angle": "Edges, texture, and background clues in one short list",
+      "intent": "informational"
+    },
+    {
+      "id": "t146",
+      "status": "queued",
+      "keyword": "filters moved to video",
+      "title": "Filters Moved to Video. That Changes Everything.",
+      "angle": "Real-time face editing and why motion used to be a safeguard",
+      "intent": "informational"
+    },
+    {
+      "id": "t147",
+      "status": "queued",
+      "keyword": "matched twice different faces",
+      "title": "I Matched With the Same Person Twice, With Different Faces",
+      "angle": "A fictional dating-app story about inconsistent photos",
+      "intent": "story"
+    },
+    {
+      "id": "t148",
+      "status": "queued",
+      "keyword": "unfilter someone elses photo ethics",
+      "title": "Un-Filtering Someone Elses Photo: Where is the Line?",
+      "angle": "Consent, curiosity, and a simple rule of thumb",
+      "intent": "informational"
+    },
+    {
+      "id": "t149",
+      "status": "queued",
+      "keyword": "filters make faces symmetrical",
+      "title": "Filters Make Faces Symmetrical. Real Faces Are Not.",
+      "angle": "Why perfect symmetry reads as pleasant but slightly wrong",
+      "intent": "informational"
+    },
+    {
+      "id": "t150",
+      "status": "queued",
+      "keyword": "photo day anxiety adults",
+      "title": "Why Photo Day at School Still Haunts Adults",
+      "angle": "The long tail of early photo disappointment",
+      "intent": "informational"
+    },
+    {
+      "id": "t151",
+      "status": "queued",
+      "keyword": "older generation filtered photos",
+      "title": "What Older Generations Think of Our Filtered Photos",
+      "angle": "A light intergenerational take on retouching norms",
+      "intent": "informational"
+    },
+    {
+      "id": "t152",
+      "status": "queued",
+      "keyword": "dating app full body photo",
+      "title": "The Full-Body Photo Question on Dating Apps",
+      "angle": "Why the request is loaded and how to handle it fairly",
+      "intent": "informational"
+    },
+    {
+      "id": "t153",
+      "status": "queued",
+      "keyword": "filter names glow soft",
+      "title": "Why Filters Have Names Like Glow and Soft",
+      "angle": "The marketing language that hides what an edit actually does",
+      "intent": "informational"
+    },
+    {
+      "id": "t154",
+      "status": "queued",
+      "keyword": "no filter filter trend",
+      "title": "The Strange Return of the No-Filter Filter",
+      "angle": "Filters designed to look like no filter at all",
+      "intent": "informational"
+    },
+    {
+      "id": "t155",
+      "status": "queued",
+      "keyword": "unfilter 101 beginners",
+      "title": "Un-Filtering 101: A Beginners Walkthrough",
+      "angle": "A calm first session with a reconstruction tool and its limits",
+      "intent": "transactional"
+    },
+    {
+      "id": "t156",
+      "status": "queued",
+      "keyword": "portrait retouching different person",
+      "title": "Where Portrait Retouching Becomes a Different Person",
+      "angle": "Drawing a personal line between polish and replacement",
+      "intent": "informational"
+    },
+    {
+      "id": "t157",
+      "status": "queued",
+      "keyword": "self perception gap face",
+      "title": "The Gap Between How You Look and How You Think You Look",
+      "angle": "Body image research explained without clinical jargon",
+      "intent": "informational"
+    },
+    {
+      "id": "t158",
+      "status": "queued",
+      "keyword": "first video call four minutes",
+      "title": "Our First Video Call Lasted Four Minutes",
+      "angle": "A fictional story about relief after a short, honest call",
+      "intent": "story"
+    },
+    {
+      "id": "t159",
+      "status": "queued",
+      "keyword": "professions edit headshots",
+      "title": "Which Professions Quietly Edit Their Headshots Most?",
+      "angle": "A light survey of industry norms around professional photos",
+      "intent": "informational"
+    },
+    {
+      "id": "t160",
+      "status": "queued",
+      "keyword": "vocabulary edited photos",
+      "title": "A Vocabulary for Talking About Edited Photos",
+      "angle": "Words for crop, enhance, retouch, reconstruct, and synthesize",
+      "intent": "informational"
+    },
+    {
+      "id": "t161",
+      "status": "queued",
+      "keyword": "honest ai tools say probably",
+      "title": "Why Honest AI Tools Say Probably",
+      "angle": "Uncertainty language as a feature rather than a weakness",
+      "intent": "informational"
+    },
+    {
+      "id": "t162",
+      "status": "queued",
+      "keyword": "dating photos all summer",
+      "title": "Why All Dating Photos Seem to Be Taken in Summer",
+      "angle": "Selection bias in profile pictures and what it hides",
+      "intent": "informational"
+    },
+    {
+      "id": "t163",
+      "status": "queued",
+      "keyword": "filtered headshot first day",
+      "title": "Your Filtered Headshot Meets Your First Day",
+      "angle": "The small awkwardness of a mismatch in person",
+      "intent": "informational"
+    },
+    {
+      "id": "t164",
+      "status": "queued",
+      "keyword": "history of selfie pose",
+      "title": "A Short History of the Selfie Pose",
+      "angle": "From angled flip-phone shots to the studied casual look",
+      "intent": "informational"
+    },
+    {
+      "id": "t165",
+      "status": "queued",
+      "keyword": "couples negotiate photos",
+      "title": "How Couples Negotiate Which Photos Get Posted",
+      "angle": "A fictional story about two people and one shared album",
+      "intent": "story"
+    },
+    {
+      "id": "t166",
+      "status": "queued",
+      "keyword": "fun side by side comparisons",
+      "title": "The Fun Side of Side-by-Side Comparisons",
+      "angle": "Why looking at two versions of a face is genuinely interesting",
+      "intent": "transactional"
+    },
+    {
+      "id": "t167",
+      "status": "queued",
+      "keyword": "close up portrait shows",
+      "title": "What a Close-Up Portrait Actually Shows",
+      "angle": "Pores, fine lines, and why detail is not a flaw",
+      "intent": "informational"
+    },
+    {
+      "id": "t168",
+      "status": "queued",
+      "keyword": "whose features filters flatten",
+      "title": "Whose Features Do Filters Flatten?",
+      "angle": "A careful look at bias in default beauty settings",
+      "intent": "informational"
+    },
+    {
+      "id": "t169",
+      "status": "queued",
+      "keyword": "mirror selfie more honest",
+      "title": "Is the Mirror Selfie More Honest Than the Front Camera?",
+      "angle": "Distance, flipping, and the trade-offs of each method",
+      "intent": "informational"
+    },
+    {
+      "id": "t170",
+      "status": "queued",
+      "keyword": "unfiltered anniversary photo",
+      "title": "We Took One Unfiltered Photo on Our Anniversary",
+      "angle": "A fictional story about keeping one honest image",
+      "intent": "story"
+    },
+    {
+      "id": "t171",
+      "status": "queued",
+      "keyword": "schools teach photo literacy",
+      "title": "Should Schools Teach Photo Literacy?",
+      "angle": "An argument for reading images as a basic skill",
+      "intent": "informational"
+    },
+    {
+      "id": "t172",
+      "status": "queued",
+      "keyword": "refresh dating photos honestly",
+      "title": "When to Refresh Your Dating Photos (Honestly)",
+      "angle": "A practical timeline for keeping a profile current",
+      "intent": "informational"
+    },
+    {
+      "id": "t173",
+      "status": "queued",
+      "keyword": "teens filters identity",
+      "title": "Teenagers, Filters and the Experiment of Identity",
+      "angle": "Editing as play, not just as pressure",
+      "intent": "informational"
+    },
+    {
+      "id": "t174",
+      "status": "queued",
+      "keyword": "portrait photographers earn trust",
+      "title": "How Portrait Photographers Earn Trust in the Filter Era",
+      "angle": "What a good photographer does differently now",
+      "intent": "informational"
+    },
+    {
+      "id": "t175",
+      "status": "queued",
+      "keyword": "face recognition and filters",
+      "title": "Do Face Recognition Systems Care About Filters?",
+      "angle": "A cautious explainer on automated face matching",
+      "intent": "informational"
+    },
+    {
+      "id": "t176",
+      "status": "queued",
+      "keyword": "candid to synthetic scale",
+      "title": "A Simple Scale From Candid to Fully Synthetic",
+      "angle": "A five-step ladder for describing how made-up an image is",
+      "intent": "informational"
+    },
+    {
+      "id": "t177",
+      "status": "queued",
+      "keyword": "unfilter photo lesson learned",
+      "title": "I Tried to Un-Filter a Photo and Learned a Lesson",
+      "angle": "A fictional story about expecting certainty and not getting it",
+      "intent": "story"
+    },
+    {
+      "id": "t178",
+      "status": "queued",
+      "keyword": "compliment on filtered photo",
+      "title": "What a Compliment Means When the Photo Was Filtered",
+      "angle": "The odd social contract behind praising an edited image",
+      "intent": "informational"
+    },
+    {
+      "id": "t179",
+      "status": "queued",
+      "keyword": "golden hour kind light",
+      "title": "Golden Hour Is Not Magic. It Is Just Kind Light.",
+      "angle": "A plain explanation of why low warm light flatters skin",
+      "intent": "informational"
+    },
+    {
+      "id": "t180",
+      "status": "queued",
+      "keyword": "old friend unrecognizable photo",
+      "title": "An Old Friend Posted a Photo and I Barely Recognized Them",
+      "angle": "A fictional story about change, editing, and tact",
+      "intent": "story"
+    },
+    {
+      "id": "t181",
+      "status": "queued",
+      "keyword": "ai learns from million faces",
+      "title": "What an AI Learns From a Million Faces",
+      "angle": "Training data and statistical averages in accessible terms",
+      "intent": "informational"
+    },
+    {
+      "id": "t182",
+      "status": "queued",
+      "keyword": "sunglasses hiding dating photo",
+      "title": "Sunglasses, Hats and the Anatomy of a Hiding Photo",
+      "angle": "What profile-picture conventions actually communicate",
+      "intent": "informational"
+    },
+    {
+      "id": "t183",
+      "status": "queued",
+      "keyword": "travel photos without filter",
+      "title": "Travel Photos Without the Filter: A Small Experiment",
+      "angle": "A fictional first-person travel diary about unedited shots",
+      "intent": "story"
+    },
+    {
+      "id": "t184",
+      "status": "queued",
+      "keyword": "holiday photos comparison spiral",
+      "title": "Holiday Photos and the Annual Comparison Spiral",
+      "angle": "Seasonal social comparison and a way to step off it",
+      "intent": "informational"
+    },
+    {
+      "id": "t185",
+      "status": "queued",
+      "keyword": "first time unfilter expectations",
+      "title": "What to Expect the First Time You Un-Filter a Photo",
+      "angle": "A short, honest orientation before you upload anything",
+      "intent": "transactional"
+    },
+    {
+      "id": "t186",
+      "status": "queued",
+      "keyword": "portrait mode blur misleading",
+      "title": "Portrait Mode Blur: Flattering or Misleading?",
+      "angle": "Computational depth of field and the artifacts it leaves",
+      "intent": "informational"
+    },
+    {
+      "id": "t187",
+      "status": "queued",
+      "keyword": "newsrooms edited images lessons",
+      "title": "What Newsrooms Learned About Edited Images",
+      "angle": "Editorial standards as a model for everyday skepticism",
+      "intent": "informational"
+    },
+    {
+      "id": "t188",
+      "status": "queued",
+      "keyword": "swapped profile picture honest",
+      "title": "I Swapped My Profile Picture for an Honest One",
+      "angle": "A fictional experiment in a smaller, better set of matches",
+      "intent": "story"
+    },
+    {
+      "id": "t189",
+      "status": "queued",
+      "keyword": "filter artifacts ears hair",
+      "title": "Strange Places to Look for Filter Artifacts",
+      "angle": "Ears, hairlines, glasses, and background edges",
+      "intent": "informational"
+    },
+    {
+      "id": "t190",
+      "status": "queued",
+      "keyword": "face editing before apps",
+      "title": "How Much We Edited Our Faces Before Apps Existed",
+      "angle": "Powder, lighting, darkroom retouching, and soft focus",
+      "intent": "informational"
+    },
+    {
+      "id": "t191",
+      "status": "queued",
+      "keyword": "video call light no filters",
+      "title": "Better Video-Call Light, Zero Filters",
+      "angle": "Practical lighting fixes that need no software at all",
+      "intent": "informational"
+    },
+    {
+      "id": "t192",
+      "status": "queued",
+      "keyword": "dating photo captions honesty",
+      "title": "What Photo Captions Reveal About Honesty",
+      "angle": "How a line of text changes the reading of an image",
+      "intent": "informational"
+    },
+    {
+      "id": "t193",
+      "status": "queued",
+      "keyword": "reconstruction media literacy",
+      "title": "Reconstruction as a Media-Literacy Exercise",
+      "angle": "Using an un-filter output to start a better conversation",
+      "intent": "informational"
+    },
+    {
+      "id": "t194",
+      "status": "queued",
+      "keyword": "mother daughter unfiltered selfie",
+      "title": "A Mother, a Daughter and One Unfiltered Selfie",
+      "angle": "A fictional family story about a small shared risk",
+      "intent": "story"
+    },
+    {
+      "id": "t195",
+      "status": "queued",
+      "keyword": "creators month off filters",
+      "title": "Why Some Creators Took a Month Off Filters",
+      "angle": "A fictionalized look at a break and what changed",
+      "intent": "informational"
+    },
+    {
+      "id": "t196",
+      "status": "queued",
+      "keyword": "photos in thirty years",
+      "title": "What We Will Think of These Photos in 30 Years",
+      "angle": "Future nostalgia and the archive we are building",
+      "intent": "informational"
+    },
+    {
+      "id": "t197",
+      "status": "queued",
+      "keyword": "framing selfie without reshaping",
+      "title": "Framing a Selfie Without Reshaping Your Face",
+      "angle": "Composition choices that flatter without editing",
+      "intent": "informational"
+    },
+    {
+      "id": "t198",
+      "status": "queued",
+      "keyword": "unfilter group photo weird",
+      "title": "Un-Filtering a Group Photo Is a Weird Experience",
+      "angle": "A fictional story about one shared image and several reactions",
+      "intent": "story"
+    },
+    {
+      "id": "t199",
+      "status": "queued",
+      "keyword": "beauty defaults phone region",
+      "title": "Beauty Defaults Vary by Phone and Region",
+      "angle": "How the same face looks different on two devices",
+      "intent": "informational"
+    },
+    {
+      "id": "t200",
+      "status": "queued",
+      "keyword": "honest profile photo set",
+      "title": "How to Build an Honest Profile Photo Set",
+      "angle": "A practical lineup that makes meeting a pleasant surprise",
+      "intent": "informational"
+    },
+    {
+      "id": "t201",
+      "status": "queued",
+      "keyword": "date better than photos",
+      "title": "The Date Went Better Than the Photos",
+      "angle": "A fictional story about low expectations and a good evening",
+      "intent": "story"
+    },
+    {
+      "id": "t202",
+      "status": "queued",
+      "keyword": "reconstruction vs restoration",
+      "title": "Reconstruction vs Restoration: Not the Same Thing",
+      "angle": "Recovering data versus making a plausible new guess",
+      "intent": "informational"
+    },
+    {
+      "id": "t203",
+      "status": "queued",
+      "keyword": "eyebrow edit changes expression",
+      "title": "The Small Edit That Changes an Expression",
+      "angle": "Why tiny shifts in brows and lids alter perceived mood",
+      "intent": "informational"
+    },
+    {
+      "id": "t204",
+      "status": "queued",
+      "keyword": "cues photo feels real",
+      "title": "Tiny Cues That Make a Photo Feel Real",
+      "angle": "Grain, asymmetry, awkward timing, and imperfect light",
+      "intent": "informational"
+    },
+    {
+      "id": "t205",
+      "status": "queued",
+      "keyword": "pre event photo anxiety",
+      "title": "The Pre-Event Photo Anxiety Nobody Admits To",
+      "angle": "Why a dinner invitation can feel like a photoshoot",
+      "intent": "informational"
+    },
+    {
+      "id": "t206",
+      "status": "queued",
+      "keyword": "unfilter friends photo rude",
+      "title": "Is It Rude to Un-Filter a Friends Photo?",
+      "angle": "A short etiquette guide with one clear default",
+      "intent": "informational"
+    },
+    {
+      "id": "t207",
+      "status": "queued",
+      "keyword": "two metre portrait rule",
+      "title": "The Two-Metre Rule for Honest Portraits",
+      "angle": "Distance as the simplest fix for facial distortion",
+      "intent": "informational"
+    },
+    {
+      "id": "t208",
+      "status": "queued",
+      "keyword": "blind date no photo",
+      "title": "I Went on a Blind Date With No Photo at All",
+      "angle": "A fictional story about arriving with zero expectations",
+      "intent": "story"
+    },
+    {
+      "id": "t209",
+      "status": "queued",
+      "keyword": "filter trends come back",
+      "title": "Why Filter Trends Come Back Every Few Years",
+      "angle": "The cyclical aesthetics of smoothing and texture",
+      "intent": "informational"
+    },
+    {
+      "id": "t210",
+      "status": "queued",
+      "keyword": "unfilter cannot recover pose",
+      "title": "The Pose No Un-Filter Tool Can Recover",
+      "angle": "A specific, honest limit of face reconstruction",
+      "intent": "informational"
+    },
+    {
+      "id": "t211",
+      "status": "queued",
+      "keyword": "real smile camera smile dating",
+      "title": "Real Smiles vs Camera Smiles on Dating Apps",
+      "angle": "Why a genuine expression reads differently in a still",
+      "intent": "informational"
+    },
+    {
+      "id": "t212",
+      "status": "queued",
+      "keyword": "explaining filters to kids",
+      "title": "Explaining Filters to a Kid Without Scaring Them",
+      "angle": "A calm, age-appropriate conversation starter",
+      "intent": "informational"
+    },
+    {
+      "id": "t213",
+      "status": "queued",
+      "keyword": "portrait session taught me",
+      "title": "What a Portrait Session Taught Me About My Face",
+      "angle": "A fictional first-person story about being photographed well",
+      "intent": "story"
+    },
+    {
+      "id": "t214",
+      "status": "queued",
+      "keyword": "honest filter label",
+      "title": "What an Honest Filter Label Would Look Like",
+      "angle": "A design thought experiment in disclosure",
+      "intent": "informational"
+    },
+    {
+      "id": "t215",
+      "status": "queued",
+      "keyword": "before after without shaming",
+      "title": "How to Share a Before-and-After Without Shaming Anyone",
+      "angle": "Framing a reveal with care rather than a gotcha",
+      "intent": "informational"
+    },
+    {
+      "id": "t216",
+      "status": "queued",
+      "keyword": "same face forty times a day",
+      "title": "Seeing the Same Face 40 Times a Day",
+      "angle": "Repetition, convergence, and why feeds feel uncanny",
+      "intent": "informational"
+    },
+    {
+      "id": "t217",
+      "status": "queued",
+      "keyword": "time cost quick touch up",
+      "title": "The Hidden Time Cost of the Quick Touch-Up",
+      "angle": "Minutes, decisions, and the mental load of a small edit",
+      "intent": "informational"
+    },
+    {
+      "id": "t218",
+      "status": "queued",
+      "keyword": "first unfiltered photo sent",
+      "title": "The First Unfiltered Photo She Sent Me",
+      "angle": "A fictional long-distance story about a small act of trust",
+      "intent": "story"
+    },
+    {
+      "id": "t219",
+      "status": "queued",
+      "keyword": "natural expression without filter",
+      "title": "Getting a Natural Expression Without a Filter",
+      "angle": "Techniques photographers use to relax a face",
+      "intent": "informational"
+    },
+    {
+      "id": "t220",
+      "status": "queued",
+      "keyword": "reading ai result with doubt",
+      "title": "Reading an AI Result With the Right Amount of Doubt",
+      "angle": "How to hold a reconstruction as a hypothesis",
+      "intent": "informational"
+    },
+    {
+      "id": "t221",
+      "status": "queued",
+      "keyword": "lighting dating photos honestly",
+      "title": "Lighting Your Dating Photos Honestly",
+      "angle": "Window light, timing, and avoiding flattering tricks",
+      "intent": "informational"
+    },
+    {
+      "id": "t222",
+      "status": "queued",
+      "keyword": "filter free week observations",
+      "title": "A Filter-Free Week: Small Observations",
+      "angle": "A fictional diary of seven days without smoothing",
+      "intent": "story"
+    },
+    {
+      "id": "t223",
+      "status": "queued",
+      "keyword": "real photo means ai era",
+      "title": "What Real Photo Means in the AI Era",
+      "angle": "A definition that survives computational photography",
+      "intent": "informational"
+    },
+    {
+      "id": "t224",
+      "status": "queued",
+      "keyword": "compare two unfilter results",
+      "title": "Comparing Two Un-Filter Results Side by Side",
+      "angle": "What variation between outputs tells you about uncertainty",
+      "intent": "transactional"
+    },
+    {
+      "id": "t225",
+      "status": "queued",
+      "keyword": "red carpet retouching unnamed",
+      "title": "Red Carpet Retouching, Without Naming Names",
+      "angle": "Industry pipelines described through fictional examples only",
+      "intent": "informational"
+    },
+    {
+      "id": "t226",
+      "status": "queued",
+      "keyword": "quiet social pressure retouch",
+      "title": "The Quiet Social Pressure to Retouch",
+      "angle": "How norms spread without anyone saying them out loud",
+      "intent": "informational"
+    },
+    {
+      "id": "t227",
+      "status": "queued",
+      "keyword": "mirror selfie vs rear camera",
+      "title": "Mirror Selfie vs Rear Camera: An Honest Comparison",
+      "angle": "Trade-offs in flipping, distance, and detail",
+      "intent": "informational"
+    },
+    {
+      "id": "t228",
+      "status": "queued",
+      "keyword": "group chat unfiltered pact",
+      "title": "Our Group Chat Made an Unfiltered Pact",
+      "angle": "A fictional story about friends and one shared rule",
+      "intent": "story"
+    },
+    {
+      "id": "t229",
+      "status": "queued",
+      "keyword": "photo boundaries before meeting",
+      "title": "Setting Photo Boundaries Before You Meet",
+      "angle": "A gentle pre-date conversation about expectations",
+      "intent": "informational"
+    },
+    {
+      "id": "t230",
+      "status": "queued",
+      "keyword": "what reconstruction shows you",
+      "title": "What a Reconstruction Is Actually Showing You",
+      "angle": "A clear product explainer with the caveat up front",
+      "intent": "transactional"
+    },
+    {
+      "id": "t231",
+      "status": "queued",
+      "keyword": "color grading changes face",
+      "title": "How Color Grading Changes a Face",
+      "angle": "Warmth, contrast, and skin tone in the final look",
+      "intent": "informational"
+    },
+    {
+      "id": "t232",
+      "status": "queued",
+      "keyword": "curiosity fine certainty not",
+      "title": "Curiosity Is Fine. Certainty Is Not.",
+      "angle": "A closing argument for holding photo judgments loosely",
       "intent": "informational"
     }
   ]
