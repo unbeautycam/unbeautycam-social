@@ -335,43 +335,53 @@
     },
     {
       "id": "t034",
-      "status": "queued",
+      "status": "used",
       "keyword": "selfie lighting honest",
       "title": "Bathroom Lighting vs. Golden Hour: How Light Changes Your Face",
       "angle": "Photographic lighting explained with the 'real appearance' frame",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-06",
+      "slug": "bathroom-lighting-vs-golden-hour-how-light-changes-your-face"
     },
     {
       "id": "t035",
-      "status": "queued",
+      "status": "used",
       "keyword": "catfish statistics 2026",
       "title": "Catfishing by the Numbers: How Common Is Photo Deception?",
       "angle": "Romance scam and misrepresentation statistics with sourcing caveats",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-06",
+      "slug": "catfishing-by-the-numbers-how-common-is-photo-deception"
     },
     {
       "id": "t036",
-      "status": "queued",
+      "status": "used",
       "keyword": "ai face reconstruction",
       "title": "From Pixels to Pores: How AI Reconstructs Hidden Faces",
       "angle": "Accessible explainer of generative priors and what 'reconstruction' means",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-06",
+      "slug": "from-pixels-to-pores-how-ai-reconstructs-hidden-faces"
     },
     {
       "id": "t037",
-      "status": "queued",
+      "status": "used",
       "keyword": "why do celebrities look different in person",
       "title": "Why Celebrities Look So Different in Person",
       "angle": "Professional retouching pipelines from red carpet to Instagram",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-06",
+      "slug": "why-celebrities-look-so-different-in-person"
     },
     {
       "id": "t038",
-      "status": "queued",
+      "status": "used",
       "keyword": "filter before after viral",
       "title": "The Filter Before-and-After Trend, Explained",
       "angle": "Why reveal videos go viral and what viewers are really reacting to",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-06",
+      "slug": "the-filter-before-and-after-trend-explained"
     },
     {
       "id": "t039",
