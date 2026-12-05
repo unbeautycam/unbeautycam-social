@@ -185,43 +185,53 @@
     },
     {
       "id": "t019",
-      "status": "queued",
+      "status": "used",
       "keyword": "skin texture trend",
       "title": "Skin Texture Is Trending: The Backlash Against Poreless Skin",
       "angle": "Makeup artists and creators embracing visible pores",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-05",
+      "slug": "skin-texture-is-trending-the-backlash-against-poreless-skin"
     },
     {
       "id": "t020",
-      "status": "queued",
+      "status": "used",
       "keyword": "ai generated influencer",
       "title": "That Influencer Might Not Exist: AI Faces on Instagram",
       "angle": "Virtual influencers and what it means when even the 'real' face is synthetic",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-05",
+      "slug": "that-influencer-might-not-exist-ai-faces-on-instagram"
     },
     {
       "id": "t021",
-      "status": "queued",
+      "status": "used",
       "keyword": "boyfriend filter reaction",
       "title": "She Showed Her Boyfriend Her Unfiltered Photo. His Reaction Surprised Her",
       "angle": "Fictional story about vulnerability and filter anxiety in relationships",
-      "intent": "story"
+      "intent": "story",
+      "usedAt": "2026-12-05",
+      "slug": "she-showed-her-boyfriend-her-unfiltered-photo-his-reaction-surprised-her"
     },
     {
       "id": "t022",
-      "status": "queued",
+      "status": "used",
       "keyword": "filter comparison side by side",
       "title": "Side by Side: What 5 Popular Filters Actually Change",
       "angle": "Visual breakdown of what each filter type does to a face",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-05",
+      "slug": "side-by-side-what-5-popular-filters-actually-change"
     },
     {
       "id": "t023",
-      "status": "queued",
+      "status": "used",
       "keyword": "online dating statistics filters",
       "title": "How Many Dating App Photos Are Filtered? The Numbers Are Wild",
       "angle": "Survey data on filter usage in dating profiles",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-05",
+      "slug": "how-many-dating-app-photos-are-filtered-the-numbers-are-wild"
     },
     {
       "id": "t024",
