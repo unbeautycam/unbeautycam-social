@@ -10,15 +10,22 @@
     "name": "UnbeautyCam",
     "description": "UnbeautyCam is a mobile app that reverses beauty filters: upload a filtered or retouched photo and it reconstructs the likely real, unfiltered face underneath - pores, texture, asymmetry and all. Built for fun comparisons, dating-app reality checks and a more honest relationship with photos.",
     "iosStoreUrl": "https://apps.apple.com/app/id6754629874",
-    "androidStoreUrl": null,
-    "androidNote": "已检索公开商店数据，未发现 Google Play 上架记录，按 iOS 单平台处理；androidStoreUrl 保持 null 而不是猜测链接。",
+    "androidStoreUrl": "https://play.google.com/store/apps/details?id=com.unbeautycam.app",
+    "androidNote": "用户提供的 Google Play 正式下载地址，用于全站\"下载 APP\"按钮。",
     "website": "https://nofilt.life/",
     "pricing": {
       "note": "第三方应用数据站记录的价格，未在官方商店页逐项核实；文章与页面不得写入具体价格，只引导到 App Store 查看当前价格。",
-      "plansSeen": ["3-day trial $8.99", "7-day membership $8.99", "monthly $29.99", "quarterly $69.99"]
+      "plansSeen": [
+        "3-day trial $8.99",
+        "7-day membership $8.99",
+        "monthly $29.99",
+        "quarterly $69.99"
+      ]
     },
     "ctaUrl": "https://unbeautycam.com/",
-    "ctaNote": "用户明确要求：全站 CTA 引流到主站 https://unbeautycam.com/，不是 App Store。iosStoreUrl 仅作事实记录，不作为博客按钮目标。App Store 链接：https://apps.apple.com/app/id6754629874（英文区名 NoFilt - AI Filter Remover，中国区名 丑颜相机 - AI去美颜，仅 iPhone）。"
+    "ctaNote": "用户明确指定三个入口：主按钮→主站 https://unbeautycam.com/；下载按钮→Google Play com.unbeautycam.app；试用按钮→网页版 https://unbeautycam.com/app/?lang=en。iosStoreUrl 仅作事实记录，不作为按钮目标。",
+    "webAppUrl": "https://unbeautycam.com/app/?lang=en",
+    "webAppNote": "用户提供的网页版试用地址，?lang=en 为英文；其他语种按钮按对应语言参数生成（es/pt/fr/de/it/nl）。"
   },
   "verifiedClaims": [
     "UnbeautyCam reconstructs an approximation of the unfiltered face from a filtered photo.",
