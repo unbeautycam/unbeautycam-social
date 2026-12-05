@@ -7,3 +7,5 @@ dist/
 reports/
 src/content/.state/
 .astro/
+
+.workbuddy/
