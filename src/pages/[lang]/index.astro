@@ -1,0 +1,33 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { otherLocales, articleUrl } from '../../i18n/config';
+import { ui, type Locale } from '../../i18n/ui';
+
+export function getStaticPaths() {
+  return otherLocales.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params as { lang: Locale };
+const t = ui[lang];
+const all = await getCollection('localizedArticles');
+const posts = all
+  .filter((p) => p.id.startsWith(`${lang}/`))
+  .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+---
+<Base locale={lang} title="Real Faces, No Filter" description={t.tagline} canonicalPath="">
+  <section class="hero">
+    <h1>Real faces, no filter.</h1>
+    <p>{t.tagline}</p>
+  </section>
+  <h2>{t.latestArticles}</h2>
+  <ul class="posts">
+    {posts.map((p) => (
+      <li>
+        <a href={articleUrl(lang, p.id.split('/').pop()!)}>{p.data.title}</a>
+        <p>{p.data.description}</p>
+        <time datetime={p.data.pubDate.toISOString()}>{p.data.pubDate.toISOString().slice(0, 10)}</time>
+      </li>
+    ))}
+  </ul>
+</Base>

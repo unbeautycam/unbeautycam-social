@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "projectName": "unbeautycam-social",
+  "siteName": "UnbeautyCam Blog",
+  "origin": "https://social.unbeautycam.com",
+  "hostname": "social.unbeautycam.com",
+  "repository": {
+    "name": "unbeautycam-social",
+    "owner": null,
+    "url": null,
+    "productionBranch": "main"
+  },
+  "framework": "astro",
+  "output": "static",
+  "trailingSlash": "always",
+  "contentRoot": "src/content/articles",
+  "localizedContentRoot": "src/content/l10n/articles",
+  "defaultLocale": "en",
+  "locales": {
+    "en": "en",
+    "es": "es",
+    "pt": "pt",
+    "fr": "fr",
+    "de": "de",
+    "it": "it",
+    "nl": "nl"
+  },
+  "localePolicy": "7 locales for European and American markets. English is the source locale; the other six are full translations of each article.",
+  "publisherName": "UnbeautyCam",
+  "brandName": "UnbeautyCam",
+  "independentSite": true
+}

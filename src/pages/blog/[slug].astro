@@ -1,0 +1,34 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { facts } from '../../i18n/config';
+import { ui } from '../../i18n/ui';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('articles');
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+const t = ui.en;
+const slug = post.id;
+---
+<Base locale="en" title={post.data.title} description={post.data.description} canonicalPath={`blog/${slug}`} translationSlug={slug}>
+  <article class="post">
+    <h1>{post.data.title}</h1>
+    <div class="meta">
+      {t.publishedOn} <time datetime={post.data.pubDate.toISOString()}>{post.data.pubDate.toISOString().slice(0, 10)}</time>
+      {post.data.updatedDate && <> · {t.updatedOn} <time datetime={post.data.updatedDate.toISOString()}>{post.data.updatedDate.toISOString().slice(0, 10)}</time></>}
+    </div>
+    <div class="content">
+      <Content />
+    </div>
+    <section class="cta">
+      <h2>{t.ctaTitle}</h2>
+      <p>{t.ctaBody}</p>
+      <a class="button" href={facts.product.ctaUrl}>{t.ctaButton}</a>
+      <p class="disclaimer">{t.disclaimer}</p>
+    </section>
+  </article>
+</Base>

@@ -1,0 +1,909 @@
+{
+  "schemaVersion": 1,
+  "projectName": "unbeautycam-social",
+  "notes": "Each topic becomes one English original article plus six translations. status: queued -> used. Never reuse a used topic; add fresh topics when the queue runs low.",
+  "topics": [
+    {
+      "id": "t001",
+      "status": "used",
+      "keyword": "how to see someone without a filter",
+      "title": "How to See What Someone Really Looks Like Without a Filter",
+      "angle": "Practical how-to: reverse image clues, video calls, and AI un-filtering tools",
+      "intent": "transactional",
+      "usedAt": "2026-12-05",
+      "slug": "how-to-see-what-someone-really-looks-like-without-a-filter"
+    },
+    {
+      "id": "t002",
+      "status": "used",
+      "keyword": "beauty filter psychology",
+      "title": "What Beauty Filters Are Quietly Doing to Your Brain",
+      "angle": "Research-backed look at self-image distortion and filter dysmorphia",
+      "intent": "informational",
+      "usedAt": "2026-12-05",
+      "slug": "what-beauty-filters-are-quietly-doing-to-your-brain"
+    },
+    {
+      "id": "t003",
+      "status": "queued",
+      "keyword": "dating app photo vs reality",
+      "title": "Her Dating App Photos vs. Reality: A Field Guide",
+      "angle": "The 7 most common retouch tricks and how to spot them before the first date",
+      "intent": "informational"
+    },
+    {
+      "id": "t004",
+      "status": "queued",
+      "keyword": "catfish filter check",
+      "title": "Not Exactly Catfishing: When Filters Do the Lying for You",
+      "angle": "The grey zone between catfishing and heavy filtering, and how to check politely",
+      "intent": "informational"
+    },
+    {
+      "id": "t005",
+      "status": "queued",
+      "keyword": "instagram vs reality",
+      "title": "Instagram vs. Reality: Why Everyone Looks the Same Now",
+      "angle": "How one 'ideal face' emerged from filter algorithms - the convergence effect",
+      "intent": "informational"
+    },
+    {
+      "id": "t006",
+      "status": "used",
+      "keyword": "unfilter a photo app",
+      "title": "Can You Actually Un-Filter a Photo? We Tested It",
+      "angle": "What AI reconstruction can and cannot recover from a filtered selfie",
+      "intent": "transactional",
+      "usedAt": "2026-12-05",
+      "slug": "can-you-actually-un-filter-a-photo-we-tested-it"
+    },
+    {
+      "id": "t007",
+      "status": "queued",
+      "keyword": "snapchat dysmorphia",
+      "title": "Snapchat Dysmorphia Is Real: Surgeons Report Patients Asking to Look Like Their Filters",
+      "angle": "The medical literature on filter-driven body dysmorphia",
+      "intent": "informational"
+    },
+    {
+      "id": "t008",
+      "status": "queued",
+      "keyword": "why do i look different in photos",
+      "title": "Why You Look Different in Photos Than in the Mirror",
+      "angle": "Front-camera distortion, focal length, and the mere-exposure effect explained",
+      "intent": "informational"
+    },
+    {
+      "id": "t009",
+      "status": "queued",
+      "keyword": "front camera distortion",
+      "title": "Your Front Camera Is Lying to You: The Science of Lens Distortion",
+      "angle": "Why noses look 30% bigger in selfies and what 'real' focal length is",
+      "intent": "informational"
+    },
+    {
+      "id": "t010",
+      "status": "queued",
+      "keyword": "first date catfish story",
+      "title": "I Showed Up to a First Date and Didn't Recognize Her",
+      "angle": "A fictional but typical story of filter shock, and how both sides felt",
+      "intent": "story"
+    },
+    {
+      "id": "t011",
+      "status": "queued",
+      "keyword": "how beauty filters work",
+      "title": "How Beauty Filters Actually Work: Face Meshes, Smoothing and Warping",
+      "angle": "Technical explainer: the 468-point face mesh behind every filter",
+      "intent": "informational"
+    },
+    {
+      "id": "t012",
+      "status": "queued",
+      "keyword": "ai remove beauty filter",
+      "title": "AI Can Now Remove Beauty Filters. Here's How It Works",
+      "angle": "Explaining reconstruction models vs. simple 'reverse' tricks",
+      "intent": "transactional"
+    },
+    {
+      "id": "t013",
+      "status": "queued",
+      "keyword": "filter addiction signs",
+      "title": "5 Signs You Might Be Addicted to Beauty Filters",
+      "angle": "Self-assessment with a compassionate, non-judgmental tone",
+      "intent": "informational"
+    },
+    {
+      "id": "t014",
+      "status": "queued",
+      "keyword": "no filter movement",
+      "title": "The No-Filter Movement: Why Gen Z Is Posting Unedited Photos",
+      "angle": "Cultural shift toward authenticity on BeReal and beyond",
+      "intent": "informational"
+    },
+    {
+      "id": "t015",
+      "status": "queued",
+      "keyword": "facetune detection",
+      "title": "How to Tell If a Photo Was Edited in Facetune",
+      "angle": "Warped backgrounds, skin texture loss, and other forensic clues",
+      "intent": "informational"
+    },
+    {
+      "id": "t016",
+      "status": "queued",
+      "keyword": "tinder photo tips honest",
+      "title": "Honest Dating Photos Get Fewer Matches But Better Dates",
+      "angle": "Data-informed argument for authenticity in dating profiles",
+      "intent": "informational"
+    },
+    {
+      "id": "t017",
+      "status": "queued",
+      "keyword": "video call real appearance",
+      "title": "The Video Call Test: The Easiest Way to See the Real Person",
+      "angle": "Why live video defeats filters (mostly) and how to suggest it smoothly",
+      "intent": "informational"
+    },
+    {
+      "id": "t018",
+      "status": "queued",
+      "keyword": "beauty standard history",
+      "title": "From Renaissance Paintings to TikTok Filters: A Short History of Retouching",
+      "angle": "Humans have always edited faces; what's new is scale and automation",
+      "intent": "informational"
+    },
+    {
+      "id": "t019",
+      "status": "queued",
+      "keyword": "skin texture trend",
+      "title": "Skin Texture Is Trending: The Backlash Against Poreless Skin",
+      "angle": "Makeup artists and creators embracing visible pores",
+      "intent": "informational"
+    },
+    {
+      "id": "t020",
+      "status": "queued",
+      "keyword": "ai generated influencer",
+      "title": "That Influencer Might Not Exist: AI Faces on Instagram",
+      "angle": "Virtual influencers and what it means when even the 'real' face is synthetic",
+      "intent": "informational"
+    },
+    {
+      "id": "t021",
+      "status": "queued",
+      "keyword": "boyfriend filter reaction",
+      "title": "She Showed Her Boyfriend Her Unfiltered Photo. His Reaction Surprised Her",
+      "angle": "Fictional story about vulnerability and filter anxiety in relationships",
+      "intent": "story"
+    },
+    {
+      "id": "t022",
+      "status": "queued",
+      "keyword": "filter comparison side by side",
+      "title": "Side by Side: What 5 Popular Filters Actually Change",
+      "angle": "Visual breakdown of what each filter type does to a face",
+      "intent": "informational"
+    },
+    {
+      "id": "t023",
+      "status": "queued",
+      "keyword": "online dating statistics filters",
+      "title": "How Many Dating App Photos Are Filtered? The Numbers Are Wild",
+      "angle": "Survey data on filter usage in dating profiles",
+      "intent": "informational"
+    },
+    {
+      "id": "t024",
+      "status": "queued",
+      "keyword": "mirror vs camera which is real",
+      "title": "Mirror or Camera: Which One Shows the Real You?",
+      "angle": "Neither is 'real' - the optics and psychology of self-perception",
+      "intent": "informational"
+    },
+    {
+      "id": "t025",
+      "status": "queued",
+      "keyword": "filter free selfie confidence",
+      "title": "I Posted an Unfiltered Selfie Every Day for 30 Days",
+      "angle": "Fictional first-person experiment and what it did to self-confidence",
+      "intent": "story"
+    },
+    {
+      "id": "t026",
+      "status": "queued",
+      "keyword": "deepfake vs beauty filter",
+      "title": "Deepfakes vs. Beauty Filters: Where's the Line?",
+      "angle": "Both alter faces algorithmically; intent and disclosure separate them",
+      "intent": "informational"
+    },
+    {
+      "id": "t027",
+      "status": "queued",
+      "keyword": "photogenic tips real",
+      "title": "How to Look Good in Photos Without Any Filter",
+      "angle": "Lighting, angles, lens distance - the honest photogenic toolkit",
+      "intent": "informational"
+    },
+    {
+      "id": "t028",
+      "status": "queued",
+      "keyword": "why filters make noses smaller",
+      "title": "Why Every Filter Shrinks Your Nose (and What That Does to Us)",
+      "angle": "The rhinoplasty effect and its documented link to surgery requests",
+      "intent": "informational"
+    },
+    {
+      "id": "t029",
+      "status": "queued",
+      "keyword": "dating profile red flags photos",
+      "title": "7 Photo Red Flags on Dating Profiles",
+      "angle": "All selfies, no full body, heavy smoothing - what each pattern suggests",
+      "intent": "informational"
+    },
+    {
+      "id": "t030",
+      "status": "queued",
+      "keyword": "unfiltered photo challenge",
+      "title": "The Unfiltered Photo Challenge: Could You Post Yours?",
+      "angle": "Interactive angle encouraging readers to try an un-filter tool on themselves first",
+      "intent": "transactional"
+    },
+    {
+      "id": "t031",
+      "status": "queued",
+      "keyword": "paris france no filter law",
+      "title": "France Requires Labels on Retouched Photos. Should Everywhere?",
+      "angle": "French and Norwegian disclosure laws for edited commercial images",
+      "intent": "informational"
+    },
+    {
+      "id": "t032",
+      "status": "queued",
+      "keyword": "tiktok bold glamour filter",
+      "title": "The Bold Glamour Filter Broke the Internet's Trust",
+      "angle": "Why TikTok's hyper-realistic filter was a turning point",
+      "intent": "informational"
+    },
+    {
+      "id": "t033",
+      "status": "queued",
+      "keyword": "how to compliment real appearance",
+      "title": "How to Talk About Looks Without the Filter Talk",
+      "angle": "Relationship communication around appearance and editing",
+      "intent": "informational"
+    },
+    {
+      "id": "t034",
+      "status": "queued",
+      "keyword": "selfie lighting honest",
+      "title": "Bathroom Lighting vs. Golden Hour: How Light Changes Your Face",
+      "angle": "Photographic lighting explained with the 'real appearance' frame",
+      "intent": "informational"
+    },
+    {
+      "id": "t035",
+      "status": "queued",
+      "keyword": "catfish statistics 2026",
+      "title": "Catfishing by the Numbers: How Common Is Photo Deception?",
+      "angle": "Romance scam and misrepresentation statistics with sourcing caveats",
+      "intent": "informational"
+    },
+    {
+      "id": "t036",
+      "status": "queued",
+      "keyword": "ai face reconstruction",
+      "title": "From Pixels to Pores: How AI Reconstructs Hidden Faces",
+      "angle": "Accessible explainer of generative priors and what 'reconstruction' means",
+      "intent": "informational"
+    },
+    {
+      "id": "t037",
+      "status": "queued",
+      "keyword": "why do celebrities look different in person",
+      "title": "Why Celebrities Look So Different in Person",
+      "angle": "Professional retouching pipelines from red carpet to Instagram",
+      "intent": "informational"
+    },
+    {
+      "id": "t038",
+      "status": "queued",
+      "keyword": "filter before after viral",
+      "title": "The Filter Before-and-After Trend, Explained",
+      "angle": "Why reveal videos go viral and what viewers are really reacting to",
+      "intent": "informational"
+    },
+    {
+      "id": "t039",
+      "status": "queued",
+      "keyword": "honest selfie guide",
+      "title": "The Honest Selfie: A Practical Guide to Unedited Photos That Still Flatter",
+      "angle": "Technique over tricks: posture, light, lens, expression",
+      "intent": "informational"
+    },
+    {
+      "id": "t040",
+      "status": "queued",
+      "keyword": "dating app verification photo",
+      "title": "Dating Apps Now Verify Photos. Does It Work?",
+      "angle": "Review of Tinder/Bumble/Hinge photo verification and its loopholes",
+      "intent": "informational"
+    },
+    {
+      "id": "t041",
+      "status": "queued",
+      "keyword": "body dysmorphia social media",
+      "title": "Social Media and Body Dysmorphia: What the Research Says",
+      "angle": "Careful, sourced summary of clinical findings",
+      "intent": "informational"
+    },
+    {
+      "id": "t042",
+      "status": "queued",
+      "keyword": "real face app test",
+      "title": "We Ran 10 Filtered Selfies Through an Un-Filter AI. Here's What Happened",
+      "angle": "Product-led test article with honest limitations",
+      "intent": "transactional"
+    },
+    {
+      "id": "t043",
+      "status": "queued",
+      "keyword": "why filters look uncanny",
+      "title": "Why Heavy Filters Trigger the Uncanny Valley",
+      "angle": "Face perception science: why 'too perfect' reads as 'wrong'",
+      "intent": "informational"
+    },
+    {
+      "id": "t044",
+      "status": "queued",
+      "keyword": "long distance relationship video call first meeting",
+      "title": "Meeting Your Long-Distance Match for the First Time",
+      "angle": "Managing expectations when you've only seen filtered photos",
+      "intent": "story"
+    },
+    {
+      "id": "t045",
+      "status": "queued",
+      "keyword": "makeup vs filter",
+      "title": "Makeup vs. Filters: Why We Accept One and Not the Other",
+      "angle": "Philosophical angle on authenticity, effort and disclosure",
+      "intent": "informational"
+    },
+    {
+      "id": "t046",
+      "status": "queued",
+      "keyword": "gen z filter use statistics",
+      "title": "Gen Z Uses Filters Differently Than Millennials",
+      "angle": "Generational attitudes toward editing and authenticity",
+      "intent": "informational"
+    },
+    {
+      "id": "t047",
+      "status": "queued",
+      "keyword": "how to take real photos",
+      "title": "How Photographers Capture 'Real' Faces (and How You Can Too)",
+      "angle": "85mm lenses, distance, natural light - lessons from portrait pros",
+      "intent": "informational"
+    },
+    {
+      "id": "t048",
+      "status": "queued",
+      "keyword": "instagram face same look",
+      "title": "Instagram Face: Why Filters Converge on One Look",
+      "angle": "The algorithmic beauty standard: high cheekbones, small nose, full lips",
+      "intent": "informational"
+    },
+    {
+      "id": "t049",
+      "status": "queued",
+      "keyword": "photo editing disclosure",
+      "title": "Should Influencers Have to Disclose Filters?",
+      "angle": "The ethics and emerging laws around edited-content labels",
+      "intent": "informational"
+    },
+    {
+      "id": "t050",
+      "status": "queued",
+      "keyword": "first impression photos dating",
+      "title": "You Have 0.1 Seconds: How First Impressions Form From Photos",
+      "angle": "Thin-slicing research applied to dating profile pictures",
+      "intent": "informational"
+    },
+    {
+      "id": "t051",
+      "status": "queued",
+      "keyword": "unfilter celebrity photo",
+      "title": "What Happens When You Un-Filter a Red Carpet Photo",
+      "angle": "Using fictional celebrity-style images to show retouching layers",
+      "intent": "transactional"
+    },
+    {
+      "id": "t052",
+      "status": "queued",
+      "keyword": "self esteem teenagers filters",
+      "title": "Filters and Teen Self-Esteem: A Guide for Parents",
+      "angle": "Practical advice for parents of filter-native teens",
+      "intent": "informational"
+    },
+    {
+      "id": "t053",
+      "status": "queued",
+      "keyword": "reverse image search dating",
+      "title": "Reverse Image Search and Other Ways to Verify a Match",
+      "angle": "The verification toolkit: image search, video call, un-filter AI",
+      "intent": "transactional"
+    },
+    {
+      "id": "t054",
+      "status": "queued",
+      "keyword": "why do i hate my face in photos",
+      "title": "Why You Hate Your Face in Photos (It's Not Your Face)",
+      "angle": "The frozen-face effect, asymmetry blindness and exposure bias",
+      "intent": "informational"
+    },
+    {
+      "id": "t055",
+      "status": "queued",
+      "keyword": "beauty filter history snapchat",
+      "title": "A Timeline of Beauty Filters: 2015 to Now",
+      "angle": "From dog ears to Bold Glamour - the arms race of face tech",
+      "intent": "informational"
+    },
+    {
+      "id": "t056",
+      "status": "queued",
+      "keyword": "real beauty campaign effect",
+      "title": "Did 'Real Beauty' Campaigns Actually Change Anything?",
+      "angle": "Marketing authenticity vs. actual authenticity, 20 years on",
+      "intent": "informational"
+    },
+    {
+      "id": "t057",
+      "status": "queued",
+      "keyword": "ai photo ethics",
+      "title": "The Ethics of AI Photo Tools: Fun, Harm and Consent",
+      "angle": "When un-filtering someone else's photo crosses a line",
+      "intent": "informational"
+    },
+    {
+      "id": "t058",
+      "status": "queued",
+      "keyword": "how to spot edited skin",
+      "title": "How to Spot Edited Skin in 3 Seconds",
+      "angle": "Texture gradients, noise patterns and too-perfect cheeks",
+      "intent": "informational"
+    },
+    {
+      "id": "t059",
+      "status": "queued",
+      "keyword": "dating over 40 filters",
+      "title": "Dating After 40: The Filter Dilemma Nobody Talks About",
+      "angle": "Age, authenticity and the pressure to erase years",
+      "intent": "informational"
+    },
+    {
+      "id": "t060",
+      "status": "queued",
+      "keyword": "what is filter dysmorphia",
+      "title": "Filter Dysmorphia, Explained by Psychologists",
+      "angle": "Definition, symptoms, and healthy coping strategies",
+      "intent": "informational"
+    },
+    {
+      "id": "t061",
+      "status": "queued",
+      "keyword": "before after filter reaction videos",
+      "title": "Why We Can't Stop Watching Filter Reveal Videos",
+      "angle": "The psychology of the reveal: surprise, schadenfreude, relief",
+      "intent": "informational"
+    },
+    {
+      "id": "t062",
+      "status": "queued",
+      "keyword": "honest dating profile experiment",
+      "title": "I Made a Completely Honest Dating Profile. Here's What Happened",
+      "angle": "Fictional 30-day experiment: unfiltered photos, honest bio",
+      "intent": "story"
+    },
+    {
+      "id": "t063",
+      "status": "queued",
+      "keyword": "ai can't unfilter limits",
+      "title": "What AI Un-Filtering Can't Do (Yet)",
+      "angle": "Honest limitations: what's recoverable vs. what's a plausible guess",
+      "intent": "informational"
+    },
+    {
+      "id": "t064",
+      "status": "queued",
+      "keyword": "portuguese dating culture photos",
+      "title": "Photo Culture in European Dating: A Tour",
+      "angle": "How filter habits differ across European dating scenes",
+      "intent": "informational"
+    },
+    {
+      "id": "t065",
+      "status": "queued",
+      "keyword": "selfie angle science",
+      "title": "The Science of Selfie Angles: What Actually Works",
+      "angle": "Camera height, distance and angle effects measured",
+      "intent": "informational"
+    },
+    {
+      "id": "t066",
+      "status": "queued",
+      "keyword": "influencer admits editing",
+      "title": "When Influencers Admit to Editing: Case Studies in Honesty",
+      "angle": "Fictionalized cases of creators who dropped filters and what happened to their engagement",
+      "intent": "informational"
+    },
+    {
+      "id": "t067",
+      "status": "queued",
+      "keyword": "photo realism ai detection",
+      "title": "Can You Tell AI-Edited From AI-Generated?",
+      "angle": "A visual literacy guide for the synthetic-media era",
+      "intent": "informational"
+    },
+    {
+      "id": "t068",
+      "status": "queued",
+      "keyword": "wedding photo retouching debate",
+      "title": "The Wedding Photo Retouching Debate",
+      "angle": "How much editing is too much for the photos you'll keep forever",
+      "intent": "informational"
+    },
+    {
+      "id": "t069",
+      "status": "queued",
+      "keyword": "zoom face fatigue",
+      "title": "Zoom Face: Why Video Calls Made Us Hate Our Faces",
+      "angle": "Self-view fatigue research and the cosmetic consult boom",
+      "intent": "informational"
+    },
+    {
+      "id": "t070",
+      "status": "queued",
+      "keyword": "raw photo trend",
+      "title": "The RAW Photo Trend: Unedited Is the New Aesthetic",
+      "angle": "Photography culture shift toward visible grain and texture",
+      "intent": "informational"
+    },
+    {
+      "id": "t071",
+      "status": "queued",
+      "keyword": "how filters changed makeup industry",
+      "title": "How Filters Changed the Makeup Industry",
+      "angle": "Makeup designed to photograph 'filtered' in real life",
+      "intent": "informational"
+    },
+    {
+      "id": "t072",
+      "status": "queued",
+      "keyword": "spot filter group photo",
+      "title": "Who Filtered the Group Photo? A Detective Story",
+      "angle": "Funny fictional story about one edited face among friends",
+      "intent": "story"
+    },
+    {
+      "id": "t073",
+      "status": "queued",
+      "keyword": "ai face app privacy",
+      "title": "What Happens to Your Face When You Upload It to an App?",
+      "angle": "Face data privacy questions to ask before using any photo app",
+      "intent": "informational"
+    },
+    {
+      "id": "t074",
+      "status": "queued",
+      "keyword": "perfect skin myth",
+      "title": "Nobody Has Poreless Skin. Not Even Models.",
+      "angle": "Dermatologist-informed reality check on skin texture",
+      "intent": "informational"
+    },
+    {
+      "id": "t075",
+      "status": "queued",
+      "keyword": "dating photo do overs",
+      "title": "The Second-Look Date: When Reality Beats the Photos",
+      "angle": "Stories (fictional) where unfiltered reality was better than the profile",
+      "intent": "story"
+    },
+    {
+      "id": "t076",
+      "status": "queued",
+      "keyword": "why filters are addictive design",
+      "title": "Filters Are Designed to Be Addictive. Here's the Mechanism",
+      "angle": "Variable rewards, social feedback loops and self-image hooks",
+      "intent": "informational"
+    },
+    {
+      "id": "t077",
+      "status": "queued",
+      "keyword": "asymmetry face attractive",
+      "title": "Your Asymmetrical Face Is More Attractive Than You Think",
+      "angle": "Research on symmetry, distinctiveness and attractiveness",
+      "intent": "informational"
+    },
+    {
+      "id": "t078",
+      "status": "queued",
+      "keyword": "how much editing is normal",
+      "title": "How Much Photo Editing Is 'Normal' in 2026?",
+      "angle": "Survey-informed look at the spectrum from cropping to restructuring",
+      "intent": "informational"
+    },
+    {
+      "id": "t079",
+      "status": "queued",
+      "keyword": "unfilter dating match story",
+      "title": "I Un-Filtered My Match's Photo Before Our Date",
+      "angle": "Fictional story exploring curiosity, guilt and honesty",
+      "intent": "story"
+    },
+    {
+      "id": "t080",
+      "status": "queued",
+      "keyword": "phone camera vs real life",
+      "title": "Your Phone Camera vs. Human Eyes: The Technical Gap",
+      "angle": "Sensors, focal lengths and computational photography vs. perception",
+      "intent": "informational"
+    },
+    {
+      "id": "t081",
+      "status": "queued",
+      "keyword": "filter free instagram accounts",
+      "title": "10 Types of Filter-Free Accounts Worth Following",
+      "angle": "The authenticity corner of social media",
+      "intent": "informational"
+    },
+    {
+      "id": "t082",
+      "status": "queued",
+      "keyword": "ai beauty standard bias",
+      "title": "Do Beauty Filters Have a Bias Problem?",
+      "angle": "Skin lightening, feature narrowing and algorithmic eurocentrism",
+      "intent": "informational"
+    },
+    {
+      "id": "t083",
+      "status": "queued",
+      "keyword": "honest selfie day",
+      "title": "What If Everyone Posted One Honest Selfie on the Same Day?",
+      "angle": "Thought experiment on collective authenticity",
+      "intent": "informational"
+    },
+    {
+      "id": "t084",
+      "status": "queued",
+      "keyword": "photoshop 30 years",
+      "title": "30 Years of Photoshop: How Retouching Became Invisible",
+      "angle": "From magazine scandals to one-tap filters",
+      "intent": "informational"
+    },
+    {
+      "id": "t085",
+      "status": "queued",
+      "keyword": "meet in person filters",
+      "title": "From Filtered Chat to First Coffee: Closing the Expectation Gap",
+      "angle": "Practical scripts for transitioning to honest photos before meeting",
+      "intent": "informational"
+    },
+    {
+      "id": "t086",
+      "status": "queued",
+      "keyword": "why men use filters too",
+      "title": "Men Use Filters Too. They Just Don't Talk About It",
+      "angle": "Jawline enhancement, skin smoothing and male filter culture",
+      "intent": "informational"
+    },
+    {
+      "id": "t087",
+      "status": "queued",
+      "keyword": "ai reconstruction accuracy",
+      "title": "How Accurate Is AI Face Reconstruction, Really?",
+      "angle": "What 'accuracy' means for un-filtering and why honest tools admit uncertainty",
+      "intent": "informational"
+    },
+    {
+      "id": "t088",
+      "status": "queued",
+      "keyword": "selfie deaths risk",
+      "title": "The Dangerous Side of the Perfect Selfie",
+      "angle": "Risk-taking behavior for photos, and the value of casual honesty",
+      "intent": "informational"
+    },
+    {
+      "id": "t089",
+      "status": "queued",
+      "keyword": "social comparison theory filters",
+      "title": "You're Comparing Your Real Face to Their Filtered One",
+      "angle": "Social comparison theory applied to feed culture",
+      "intent": "informational"
+    },
+    {
+      "id": "t090",
+      "status": "queued",
+      "keyword": "face tune psychology why we edit",
+      "title": "The Psychology of Why We Edit Our Faces",
+      "angle": "Self-discrepancy theory: actual self vs. ideal self vs. feed self",
+      "intent": "informational"
+    },
+    {
+      "id": "t091",
+      "status": "queued",
+      "keyword": "unfiltered movement brands",
+      "title": "Brands Are Dropping Retouching. Is It Real or Marketing?",
+      "angle": "Aerie, CVS and the business of 'unretouched' pledges",
+      "intent": "informational"
+    },
+    {
+      "id": "t092",
+      "status": "queued",
+      "keyword": "how to feel good unfiltered",
+      "title": "How to Feel Good About Your Unfiltered Face",
+      "angle": "Exposure therapy, neutral self-talk and realistic reference points",
+      "intent": "informational"
+    },
+    {
+      "id": "t093",
+      "status": "queued",
+      "keyword": "ai face reading myths",
+      "title": "Can AI Really Judge Personality From a Face? (No.)",
+      "angle": "Debunking physiognomy 2.0 while explaining real face AI limits",
+      "intent": "informational"
+    },
+    {
+      "id": "t094",
+      "status": "queued",
+      "keyword": "dating app photo order strategy",
+      "title": "The Optimal Dating Photo Lineup: Honest Edition",
+      "angle": "Which photos to include so reality is a pleasant surprise, not a shock",
+      "intent": "informational"
+    },
+    {
+      "id": "t095",
+      "status": "queued",
+      "keyword": "video vs photo appearance",
+      "title": "Why You Look Better in Video Than in Photos",
+      "angle": "The frozen-in-time problem and movement's effect on attractiveness",
+      "intent": "informational"
+    },
+    {
+      "id": "t096",
+      "status": "queued",
+      "keyword": "filter use job interview photo",
+      "title": "Should You Filter Your LinkedIn Photo?",
+      "angle": "Professional contexts have different rules - and real risks",
+      "intent": "informational"
+    },
+    {
+      "id": "t097",
+      "status": "queued",
+      "keyword": "age filter apps trend",
+      "title": "Age Filters, Gender Filters, Baby Filters: Why Face Transformation Never Gets Old",
+      "angle": "The enduring appeal of seeing a different self",
+      "intent": "informational"
+    },
+    {
+      "id": "t098",
+      "status": "queued",
+      "keyword": "honest photo contract couples",
+      "title": "The Unfiltered Agreement: Couples Who Ditch Filters Together",
+      "angle": "Fictional but grounded look at shared authenticity norms",
+      "intent": "story"
+    },
+    {
+      "id": "t099",
+      "status": "queued",
+      "keyword": "how algorithms rank pretty faces",
+      "title": "Do Social Algorithms Prefer Filtered Faces?",
+      "angle": "Engagement optimization and the feedback loop of beauty content",
+      "intent": "informational"
+    },
+    {
+      "id": "t100",
+      "status": "queued",
+      "keyword": "real face day experiment",
+      "title": "One Day, Zero Filters: What Happened When Our Team Went Unfiltered",
+      "angle": "Fictional newsroom-style experiment with honest takeaways",
+      "intent": "story"
+    },
+    {
+      "id": "t101",
+      "status": "queued",
+      "keyword": "photo editing apps comparison honest",
+      "title": "The Honest Guide to Photo Apps: Enhance, Restore, or Reconstruct?",
+      "angle": "Category map: editors, filters, and un-filter tools like UnbeautyCam",
+      "intent": "transactional"
+    },
+    {
+      "id": "t102",
+      "status": "queued",
+      "keyword": "why vacation photos lie",
+      "title": "Your Vacation Photos Are Lying (and That's Mostly Fine)",
+      "angle": "Curation vs. deception: where filters fit on the honesty spectrum",
+      "intent": "informational"
+    },
+    {
+      "id": "t103",
+      "status": "queued",
+      "keyword": "skin positivity movement",
+      "title": "Skin Positivity: The Movement Showing Real Texture",
+      "angle": "Creators normalizing acne, scars and pores",
+      "intent": "informational"
+    },
+    {
+      "id": "t104",
+      "status": "queued",
+      "keyword": "ai unfilter how to use",
+      "title": "How to Un-Filter a Photo in 10 Seconds",
+      "angle": "Step-by-step product tutorial with honest expectations",
+      "intent": "transactional"
+    },
+    {
+      "id": "t105",
+      "status": "queued",
+      "keyword": "beauty filter mental health teens",
+      "title": "Filters and Teen Mental Health: What Parents Should Watch For",
+      "angle": "Warning signs and conversation starters, non-alarmist",
+      "intent": "informational"
+    },
+    {
+      "id": "t106",
+      "status": "queued",
+      "keyword": "candid photo revival",
+      "title": "The Candid Revival: Why Posed Perfection Is Out",
+      "angle": "Blurry, mid-laugh, unposed - the new status symbol",
+      "intent": "informational"
+    },
+    {
+      "id": "t107",
+      "status": "queued",
+      "keyword": "matching with filtered photos ethics",
+      "title": "Is Filtering Your Dating Photos a Form of Lying?",
+      "angle": "Philosophy-of-deception angle with practical takeaways",
+      "intent": "informational"
+    },
+    {
+      "id": "t108",
+      "status": "queued",
+      "keyword": "how models look without makeup retouch",
+      "title": "What Professional Models Look Like Before Retouching",
+      "angle": "Industry insight: even 'perfect' faces get processed",
+      "intent": "informational"
+    },
+    {
+      "id": "t109",
+      "status": "queued",
+      "keyword": "unfilter app review honest",
+      "title": "UnbeautyCam Review: What Un-Filtering Actually Shows You",
+      "angle": "Transparent product review: strengths, limits, best use cases",
+      "intent": "transactional"
+    },
+    {
+      "id": "t110",
+      "status": "queued",
+      "keyword": "digital self vs real self",
+      "title": "Your Digital Self vs. Your Real Self: Living With Two Faces",
+      "angle": "Identity psychology in the filtered era",
+      "intent": "informational"
+    },
+    {
+      "id": "t111",
+      "status": "queued",
+      "keyword": "europe photo retouch laws",
+      "title": "Europe Is Regulating Retouched Photos. Here's Where",
+      "angle": "France, Norway, Israel and the disclosure-law landscape",
+      "intent": "informational"
+    },
+    {
+      "id": "t112",
+      "status": "queued",
+      "keyword": "why we trust unfiltered content",
+      "title": "Why Unfiltered Content Feels More Trustworthy",
+      "angle": "Authenticity cues and parasocial trust research",
+      "intent": "informational"
+    }
+  ]
+}

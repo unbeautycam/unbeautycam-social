@@ -1,0 +1,59 @@
+# Inactive handoff example. Install only in the NEW repository after scripts exist.
+name: Generate reviewed content
+on:
+  workflow_dispatch:
+    inputs:
+      request_id:
+        description: Unique request ID; a failed or uncertain attempt must not be blindly replayed
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: content-main
+  cancel-in-progress: false
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Verify newsite generator contract
+        run: |
+          node -e "const p=require('./package.json'); for(const s of ['content:generate','content:validate','build','seo:check']) if(!p.scripts?.[s]) throw Error('Missing script: '+s)"
+      - name: Verify this new site's generation configuration
+        run: |
+          node -e "const c=require('./config/content-program.json'); if(c.projectName!=='unbeautycam-social'||c.enabled!==true||!c.topicPolicy||!c.readerAudience||!c.provider||!c.model||!Number.isInteger(c.maxArticlesPerRun)||c.maxArticlesPerRun<1||!Number.isInteger(c.maxArticlesPerDay)||c.maxArticlesPerDay<c.maxArticlesPerRun) throw Error('Configure and enable this new site before generation')"
+      - name: Generate once and preserve durable attempt in the generator
+        env:
+          CONTENT_REQUEST_ID: ${{ inputs.request_id }}
+          CONTENT_API_KEY: ${{ secrets.CONTENT_API_KEY }}
+          SITE_URL: https://social.unbeautycam.com
+        run: npm run content:generate
+      - run: npm run content:validate
+      - run: npm run build
+      - run: npm run seo:check
+      - name: Commit reviewed reader content
+        run: |
+          git config user.name unbeautycam-social-bot
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -- src/content
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "content: publish reviewed content" -m "Co-Authored-By: Codex <noreply@openai.com>"
+          git push origin HEAD:main
+      - name: Preserve original run evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: content-run-${{ github.run_id }}-${{ github.run_attempt }}
+          path: reports/
+          if-no-files-found: warn

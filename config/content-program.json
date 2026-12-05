@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "projectName": "unbeautycam-social",
+  "enabled": true,
+  "implementationStatus": "generator_implemented",
+  "siteOrigin": "https://social.unbeautycam.com",
+  "mode": "new_original_content",
+  "queueFile": "config/keywords-queue.json",
+  "factsFile": "config/facts.json",
+  "sourceLocale": "en",
+  "translationLocales": ["es", "pt", "fr", "de", "it", "nl"],
+  "publishOnlyWhenAllConfiguredLocalesValidated": true,
+  "provider": "openai-compatible",
+  "model": "gpt-4o-mini",
+  "apiBaseUrlEnv": "CONTENT_API_BASE_URL",
+  "apiKeyEnv": "CONTENT_API_KEY",
+  "timeZone": "Asia/Shanghai",
+  "schedule": "daily",
+  "maxArticlesPerRun": 100,
+  "maxArticlesPerDay": 100,
+  "topicPolicy": "SEO blog for European and American users about beauty filters vs real appearance, dating-app photo deception, AI un-filtering, selfie psychology, and photo authenticity. Every article ends with a call-to-action to try UnbeautyCam.",
+  "readerAudience": "English, Spanish, Portuguese, French, German, Italian and Dutch speaking adults (18-40) in North America and Europe who use dating apps, Instagram, TikTok and are curious or skeptical about beauty filters.",
+  "requestIdEnv": "CONTENT_REQUEST_ID",
+  "deduplication": {
+    "key": "request_id",
+    "persistBeforeProviderCall": true,
+    "unknownResultPolicy": "read_original_receipt_do_not_blindly_retry"
+  },
+  "publication": {
+    "originalDates": "actual creation and substantive revision dates",
+    "checks": [
+      "content:validate",
+      "build",
+      "seo:check"
+    ],
+    "gitBranch": "main",
+    "deployment": "Cloudflare Pages Git integration"
+  },
+  "importExistingSiteContent": false
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "projectName": "unbeautycam-social",
+  "mainOrigin": "https://social.unbeautycam.com",
+  "gsc": {
+    "enabled": false,
+    "propertyTypeSuggested": "url-prefix",
+    "siteUrlSuggested": "https://social.unbeautycam.com/",
+    "verifiedSiteUrl": null,
+    "pageFilter": "^https://social\\.unbeautycam\\.com/",
+    "searchType": "web",
+    "timeZone": "America/Los_Angeles",
+    "trackerId": null
+  },
+  "ga4": {
+    "enabled": false,
+    "property": null,
+    "measurementId": null,
+    "hostNameFilter": "social.unbeautycam.com"
+  },
+  "businessAction": {
+    "enabled": false,
+    "eventNameSuggested": "cta_click",
+    "targetUrl": null,
+    "metric": "raw eventCount",
+    "meaning": null
+  },
+  "seo": {
+    "canonicalOrigin": "https://social.unbeautycam.com",
+    "sitemap": "https://social.unbeautycam.com/sitemap-index.xml",
+    "robots": "https://social.unbeautycam.com/robots.txt"
+  },
+  "geo": {
+    "enabled": false,
+    "citations": [],
+    "referralSources": [],
+    "measurementPolicy": "Keep search performance, AI referral sessions, independently verified answer citations and business actions separate."
+  },
+  "followupDays": [
+    7,
+    14,
+    28
+  ],
+  "importHistoricalMetrics": false
+}

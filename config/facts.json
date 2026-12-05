@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "projectName": "unbeautycam-social",
+  "siteOrigin": "https://social.unbeautycam.com",
+  "publisher": {
+    "name": "UnbeautyCam",
+    "url": "https://social.unbeautycam.com"
+  },
+  "product": {
+    "name": "UnbeautyCam",
+    "description": "UnbeautyCam is a mobile app that reverses beauty filters: upload a filtered or retouched photo and it reconstructs the likely real, unfiltered face underneath - pores, texture, asymmetry and all. Built for fun comparisons, dating-app reality checks and a more honest relationship with photos.",
+    "iosStoreUrl": null,
+    "androidStoreUrl": null,
+    "ctaUrl": "https://unbeautycam.com/",
+    "ctaNote": "Interim CTA target is the main domain. Replace iosStoreUrl / androidStoreUrl with the real App Store / Google Play links as soon as the owner provides them, then update ctaUrl usage in src/i18n/ui.ts if a store link is preferred."
+  },
+  "verifiedClaims": [
+    "UnbeautyCam reconstructs an approximation of the unfiltered face from a filtered photo.",
+    "The result is an AI reconstruction, not a photograph of the real person; it shows the likely real appearance, not a verified identity.",
+    "UnbeautyCam is designed for entertainment, curiosity and media literacy about beauty filters."
+  ],
+  "claimBoundaries": [
+    "Never claim the reconstruction is the person's actual real face or proof of identity.",
+    "Never name or target real influencers or real people in articles; use fictional examples only.",
+    "Do not state a price, subscription tier or store rating until the owner provides them."
+  ],
+  "reviewedSources": [],
+  "socialProfiles": [],
+  "note": "Store URLs and pricing pending from owner (user confirmed the app is live on app stores but links not yet supplied)."
+}

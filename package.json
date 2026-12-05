@@ -1,0 +1,18 @@
+{
+  "name": "unbeautycam-social",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/write-deployment-marker.mjs",
+    "preview": "astro preview",
+    "content:generate": "node scripts/generate-content.mjs",
+    "content:validate": "node scripts/validate-content.mjs",
+    "seo:check": "node scripts/seo-check.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.4.1",
+    "astro": "^5.13.2"
+  }
+}

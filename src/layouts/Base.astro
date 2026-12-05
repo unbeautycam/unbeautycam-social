@@ -1,0 +1,119 @@
+---
+import { site, localePath, articleUrl, localeCodes } from '../i18n/config';
+import { ui, localeNames, type Locale } from '../i18n/ui';
+
+interface Props {
+  locale: Locale;
+  title: string;
+  description: string;
+  canonicalPath: string;
+  translationSlug?: string;
+}
+
+const { locale, title, description, canonicalPath, translationSlug } = Astro.props;
+const t = ui[locale];
+const canonical = new URL(localePath(locale, canonicalPath), site.origin).href;
+const fullTitle = `${title} | ${site.siteName}`;
+---
+<!doctype html>
+<html lang={site.locales[locale]}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {translationSlug && localeCodes.map((l) => (
+      <link rel="alternate" hreflang={site.locales[l as Locale] ?? l} href={new URL(articleUrl(l, translationSlug), site.origin).href} />
+    ))}
+    {translationSlug && <link rel="alternate" hreflang="x-default" href={new URL(articleUrl(site.defaultLocale, translationSlug), site.origin).href} />}
+    <style>
+      :root {
+        --bg: #faf9f7;
+        --fg: #1c1a17;
+        --muted: #6b6660;
+        --accent: #d4491f;
+        --card: #ffffff;
+        --border: #e8e4de;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Georgia, 'Times New Roman', serif;
+        background: var(--bg);
+        color: var(--fg);
+        line-height: 1.65;
+      }
+      header.site {
+        border-bottom: 1px solid var(--border);
+        background: var(--card);
+      }
+      .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+      header.site .wrap {
+        display: flex; align-items: center; justify-content: space-between;
+        padding-top: 14px; padding-bottom: 14px;
+      }
+      .brand { font-weight: bold; font-size: 1.2rem; text-decoration: none; color: var(--fg); }
+      .brand span { color: var(--accent); }
+      nav.lang { font-size: 0.8rem; font-family: system-ui, sans-serif; }
+      nav.lang a { color: var(--muted); text-decoration: none; margin-left: 8px; }
+      nav.lang a[aria-current] { color: var(--accent); font-weight: bold; }
+      main { padding: 32px 0 64px; }
+      article.post h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
+      .meta { color: var(--muted); font-size: 0.85rem; font-family: system-ui, sans-serif; margin-bottom: 24px; }
+      .content h2 { font-size: 1.35rem; margin-top: 36px; }
+      .content p { margin: 16px 0; }
+      .content ul { padding-left: 22px; }
+      .cta {
+        margin: 40px 0; padding: 24px;
+        background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      }
+      .cta h2 { margin-top: 0; font-size: 1.2rem; }
+      .cta p { font-family: system-ui, sans-serif; font-size: 0.95rem; color: var(--muted); }
+      .cta a.button {
+        display: inline-block; background: var(--accent); color: #fff;
+        padding: 10px 22px; border-radius: 8px; text-decoration: none;
+        font-family: system-ui, sans-serif; font-weight: bold;
+      }
+      .disclaimer { font-size: 0.8rem; color: var(--muted); font-family: system-ui, sans-serif; }
+      ul.posts { list-style: none; padding: 0; }
+      ul.posts li {
+        background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+        padding: 20px 24px; margin-bottom: 16px;
+      }
+      ul.posts a { text-decoration: none; color: var(--fg); font-size: 1.15rem; font-weight: bold; }
+      ul.posts a:hover { color: var(--accent); }
+      ul.posts p { margin: 6px 0 0; color: var(--muted); font-size: 0.9rem; font-family: system-ui, sans-serif; }
+      ul.posts time { font-size: 0.78rem; color: var(--muted); font-family: system-ui, sans-serif; }
+      .hero { padding: 16px 0 32px; }
+      .hero h1 { font-size: 2.2rem; margin-bottom: 8px; }
+      .hero p { color: var(--muted); font-size: 1.05rem; max-width: 560px; }
+      footer.site {
+        border-top: 1px solid var(--border); padding: 24px 0 40px;
+        font-size: 0.8rem; color: var(--muted); font-family: system-ui, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site">
+      <div class="wrap">
+        <a class="brand" href={localePath(locale)}>Unbeauty<span>Cam</span></a>
+        <nav class="lang" aria-label={t.languageLabel}>
+          {localeCodes.map((l) => (
+            <a href={translationSlug ? articleUrl(l, translationSlug) : localePath(l)} aria-current={l === locale ? 'true' : undefined}>
+              {localeNames[l as Locale]}
+            </a>
+          ))}
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <slot />
+    </main>
+    <footer class="site">
+      <div class="wrap">
+        <p>© {new Date().getFullYear()} {site.publisherName}. {t.disclaimer}</p>
+      </div>
+    </footer>
+  </body>
+</html>
