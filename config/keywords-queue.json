@@ -25,27 +25,33 @@
     },
     {
       "id": "t003",
-      "status": "queued",
+      "status": "used",
       "keyword": "dating app photo vs reality",
       "title": "Her Dating App Photos vs. Reality: A Field Guide",
       "angle": "The 7 most common retouch tricks and how to spot them before the first date",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-05",
+      "slug": "her-dating-app-photos-vs-reality-a-field-guide"
     },
     {
       "id": "t004",
-      "status": "queued",
+      "status": "used",
       "keyword": "catfish filter check",
       "title": "Not Exactly Catfishing: When Filters Do the Lying for You",
       "angle": "The grey zone between catfishing and heavy filtering, and how to check politely",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-05",
+      "slug": "not-exactly-catfishing-when-filters-do-the-lying-for-you"
     },
     {
       "id": "t005",
-      "status": "queued",
+      "status": "used",
       "keyword": "instagram vs reality",
       "title": "Instagram vs. Reality: Why Everyone Looks the Same Now",
       "angle": "How one 'ideal face' emerged from filter algorithms - the convergence effect",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-05",
+      "slug": "instagram-vs-reality-why-everyone-looks-the-same-now"
     },
     {
       "id": "t006",
@@ -59,19 +65,23 @@
     },
     {
       "id": "t007",
-      "status": "queued",
+      "status": "used",
       "keyword": "snapchat dysmorphia",
       "title": "Snapchat Dysmorphia Is Real: Surgeons Report Patients Asking to Look Like Their Filters",
       "angle": "The medical literature on filter-driven body dysmorphia",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-05",
+      "slug": "snapchat-dysmorphia-is-real-surgeons-report-patients-asking-to-look-like-their-filters"
     },
     {
       "id": "t008",
-      "status": "queued",
+      "status": "used",
       "keyword": "why do i look different in photos",
       "title": "Why You Look Different in Photos Than in the Mirror",
       "angle": "Front-camera distortion, focal length, and the mere-exposure effect explained",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-05",
+      "slug": "why-you-look-different-in-photos-than-in-the-mirror"
     },
     {
       "id": "t009",
