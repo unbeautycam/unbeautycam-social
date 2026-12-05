@@ -235,43 +235,53 @@
     },
     {
       "id": "t024",
-      "status": "queued",
+      "status": "used",
       "keyword": "mirror vs camera which is real",
       "title": "Mirror or Camera: Which One Shows the Real You?",
       "angle": "Neither is 'real' - the optics and psychology of self-perception",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-06",
+      "slug": "mirror-or-camera-which-one-shows-the-real-you"
     },
     {
       "id": "t025",
-      "status": "queued",
+      "status": "used",
       "keyword": "filter free selfie confidence",
       "title": "I Posted an Unfiltered Selfie Every Day for 30 Days",
       "angle": "Fictional first-person experiment and what it did to self-confidence",
-      "intent": "story"
+      "intent": "story",
+      "usedAt": "2026-12-06",
+      "slug": "i-posted-an-unfiltered-selfie-every-day-for-30-days"
     },
     {
       "id": "t026",
-      "status": "queued",
+      "status": "used",
       "keyword": "deepfake vs beauty filter",
       "title": "Deepfakes vs. Beauty Filters: Where's the Line?",
       "angle": "Both alter faces algorithmically; intent and disclosure separate them",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-06",
+      "slug": "deepfakes-vs-beauty-filters-where-s-the-line"
     },
     {
       "id": "t027",
-      "status": "queued",
+      "status": "used",
       "keyword": "photogenic tips real",
       "title": "How to Look Good in Photos Without Any Filter",
       "angle": "Lighting, angles, lens distance - the honest photogenic toolkit",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-06",
+      "slug": "how-to-look-good-in-photos-without-any-filter"
     },
     {
       "id": "t028",
-      "status": "queued",
+      "status": "used",
       "keyword": "why filters make noses smaller",
       "title": "Why Every Filter Shrinks Your Nose (and What That Does to Us)",
       "angle": "The rhinoplasty effect and its documented link to surgery requests",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-06",
+      "slug": "why-every-filter-shrinks-your-nose-and-what-that-does-to-us"
     },
     {
       "id": "t029",
