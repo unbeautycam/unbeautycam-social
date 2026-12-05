@@ -285,43 +285,53 @@
     },
     {
       "id": "t029",
-      "status": "queued",
+      "status": "used",
       "keyword": "dating profile red flags photos",
       "title": "7 Photo Red Flags on Dating Profiles",
       "angle": "All selfies, no full body, heavy smoothing - what each pattern suggests",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-06",
+      "slug": "7-photo-red-flags-on-dating-profiles"
     },
     {
       "id": "t030",
-      "status": "queued",
+      "status": "used",
       "keyword": "unfiltered photo challenge",
       "title": "The Unfiltered Photo Challenge: Could You Post Yours?",
       "angle": "Interactive angle encouraging readers to try an un-filter tool on themselves first",
-      "intent": "transactional"
+      "intent": "transactional",
+      "usedAt": "2026-12-06",
+      "slug": "the-unfiltered-photo-challenge-could-you-post-yours"
     },
     {
       "id": "t031",
-      "status": "queued",
+      "status": "used",
       "keyword": "paris france no filter law",
       "title": "France Requires Labels on Retouched Photos. Should Everywhere?",
       "angle": "French and Norwegian disclosure laws for edited commercial images",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-06",
+      "slug": "france-requires-labels-on-retouched-photos-should-everywhere"
     },
     {
       "id": "t032",
-      "status": "queued",
+      "status": "used",
       "keyword": "tiktok bold glamour filter",
       "title": "The Bold Glamour Filter Broke the Internet's Trust",
       "angle": "Why TikTok's hyper-realistic filter was a turning point",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-06",
+      "slug": "the-bold-glamour-filter-broke-the-internet-s-trust"
     },
     {
       "id": "t033",
-      "status": "queued",
+      "status": "used",
       "keyword": "how to compliment real appearance",
       "title": "How to Talk About Looks Without the Filter Talk",
       "angle": "Relationship communication around appearance and editing",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-06",
+      "slug": "how-to-talk-about-looks-without-the-filter-talk"
     },
     {
       "id": "t034",
