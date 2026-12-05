@@ -9,10 +9,10 @@
   "product": {
     "name": "UnbeautyCam",
     "description": "UnbeautyCam is a mobile app that reverses beauty filters: upload a filtered or retouched photo and it reconstructs the likely real, unfiltered face underneath - pores, texture, asymmetry and all. Built for fun comparisons, dating-app reality checks and a more honest relationship with photos.",
-    "iosStoreUrl": null,
+    "iosStoreUrl": "https://apps.apple.com/app/id6754629874",
     "androidStoreUrl": null,
-    "ctaUrl": "https://unbeautycam.com/",
-    "ctaNote": "Interim CTA target is the main domain. Replace iosStoreUrl / androidStoreUrl with the real App Store / Google Play links as soon as the owner provides them, then update ctaUrl usage in src/i18n/ui.ts if a store link is preferred."
+    "ctaUrl": "https://apps.apple.com/app/id6754629874",
+    "ctaNote": "CTA 指向 App Store（地区中性链接，自动跳转用户所在区）。注意：该 App 在英文区的名称是 NoFilt - AI Filter Remover，中国区为 丑颜相机 - AI去美颜；仅 iPhone，免费 + 应用内购买。Android 链接待用户提供。"
   },
   "verifiedClaims": [
     "UnbeautyCam reconstructs an approximation of the unfiltered face from a filtered photo.",
@@ -26,5 +26,5 @@
   ],
   "reviewedSources": [],
   "socialProfiles": [],
-  "note": "Store URLs and pricing pending from owner (user confirmed the app is live on app stores but links not yet supplied)."
+  "note": "iOS 链接已于 2026-12-05 通过公开 App Store 页面确认（ID 6754629874）。Android 版与定价结构待用户提供。"
 }
