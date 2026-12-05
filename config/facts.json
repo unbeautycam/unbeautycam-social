@@ -11,6 +11,12 @@
     "description": "UnbeautyCam is a mobile app that reverses beauty filters: upload a filtered or retouched photo and it reconstructs the likely real, unfiltered face underneath - pores, texture, asymmetry and all. Built for fun comparisons, dating-app reality checks and a more honest relationship with photos.",
     "iosStoreUrl": "https://apps.apple.com/app/id6754629874",
     "androidStoreUrl": null,
+    "androidNote": "已检索公开商店数据，未发现 Google Play 上架记录，按 iOS 单平台处理；androidStoreUrl 保持 null 而不是猜测链接。",
+    "website": "https://nofilt.life/",
+    "pricing": {
+      "note": "第三方应用数据站记录的价格，未在官方商店页逐项核实；文章与页面不得写入具体价格，只引导到 App Store 查看当前价格。",
+      "plansSeen": ["3-day trial $8.99", "7-day membership $8.99", "monthly $29.99", "quarterly $69.99"]
+    },
     "ctaUrl": "https://apps.apple.com/app/id6754629874",
     "ctaNote": "CTA 指向 App Store（地区中性链接，自动跳转用户所在区）。注意：该 App 在英文区的名称是 NoFilt - AI Filter Remover，中国区为 丑颜相机 - AI去美颜；仅 iPhone，免费 + 应用内购买。Android 链接待用户提供。"
   },
@@ -26,5 +32,5 @@
   ],
   "reviewedSources": [],
   "socialProfiles": [],
-  "note": "iOS 链接已于 2026-12-05 通过公开 App Store 页面确认（ID 6754629874）。Android 版与定价结构待用户提供。"
+  "note": "iOS 链接（ID 6754629874）、官网 nofilt.life 与订阅制价格信息已于 2026-12-05 通过公开来源检索；无 Google Play 记录。具体价格不作为文章声明。"
 }
