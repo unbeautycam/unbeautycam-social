@@ -17,19 +17,20 @@
   "customDomain": "social.unbeautycam.com",
   "dns": {
     "zone": "unbeautycam.com",
-    "zoneId": null,
+    "zoneId": "850ccddaa19111ae63a1340a79750dfd",
     "type": "CNAME",
     "name": "social",
     "target": "unbeautycam-social.pages.dev",
     "proxied": true,
     "ttl": 1,
-    "status": "pending: domain unbeautycam.com is NOT in this Cloudflare account (zones API returned 0); CNAME must be added at the actual DNS provider"
+    "status": "active",
+    "accountId": "b36d081f07b8ad1544f5630b80695697"
   },
   "deploymentMarkerPath": "/.well-known/deployment.json",
   "acceptance": {
     "expected": "Full commit SHA equals actual main commit, correct HTTPS and target page content",
-    "verifiedCommit": null,
-    "verifiedAt": null
+    "verifiedCommit": "301dc72b4647db167750131274fd5372b21fe963",
+    "verifiedAt": "2026-12-05T10:21:15.129Z"
   },
   "liveConfigured": true,
   "accountIdFromHandoff": "b36d081f07b8ad1544f5630b80695697",
@@ -38,5 +39,6 @@
     "url": "https://github.com/unbeautycam/unbeautycam-social",
     "pushedCommit": "8bc902210d6a1d5b630577136050a7b30de94cd3"
   },
-  "verifiedAt": "2026-12-05T08:30:11.183Z"
+  "verifiedAt": "2026-12-05T10:21:15.129Z",
+  "verifiedCommit": "301dc72b4647db167750131274fd5372b21fe963"
 }

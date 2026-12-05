@@ -135,43 +135,53 @@
     },
     {
       "id": "t014",
-      "status": "queued",
+      "status": "used",
       "keyword": "no filter movement",
       "title": "The No-Filter Movement: Why Gen Z Is Posting Unedited Photos",
       "angle": "Cultural shift toward authenticity on BeReal and beyond",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-05",
+      "slug": "the-no-filter-movement-why-gen-z-is-posting-unedited-photos"
     },
     {
       "id": "t015",
-      "status": "queued",
+      "status": "used",
       "keyword": "facetune detection",
       "title": "How to Tell If a Photo Was Edited in Facetune",
       "angle": "Warped backgrounds, skin texture loss, and other forensic clues",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-05",
+      "slug": "how-to-tell-if-a-photo-was-edited-in-facetune"
     },
     {
       "id": "t016",
-      "status": "queued",
+      "status": "used",
       "keyword": "tinder photo tips honest",
       "title": "Honest Dating Photos Get Fewer Matches But Better Dates",
       "angle": "Data-informed argument for authenticity in dating profiles",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-05",
+      "slug": "honest-dating-photos-get-fewer-matches-but-better-dates"
     },
     {
       "id": "t017",
-      "status": "queued",
+      "status": "used",
       "keyword": "video call real appearance",
       "title": "The Video Call Test: The Easiest Way to See the Real Person",
       "angle": "Why live video defeats filters (mostly) and how to suggest it smoothly",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-05",
+      "slug": "the-video-call-test-the-easiest-way-to-see-the-real-person"
     },
     {
       "id": "t018",
-      "status": "queued",
+      "status": "used",
       "keyword": "beauty standard history",
       "title": "From Renaissance Paintings to TikTok Filters: A Short History of Retouching",
       "angle": "Humans have always edited faces; what's new is scale and automation",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-05",
+      "slug": "from-renaissance-paintings-to-tiktok-filters-a-short-history-of-retouching"
     },
     {
       "id": "t019",
