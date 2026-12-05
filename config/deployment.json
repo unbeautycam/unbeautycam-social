@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "projectName": "unbeautycam-social",
   "hosting": "cloudflare-pages",
-  "accountId": "b36d081f07b8ad1544f5630b80695697",
-  "accountIdSource": "User supplied dashboard URL; not authenticated readback",
+  "accountId": "3210d85ed91bae4b4624f7bc54a306b3",
+  "accountIdSource": "Browser-verified Cloudflare dashboard account (y839995892)",
   "projectNameRequested": "unbeautycam-social",
-  "projectNameActual": null,
+  "projectNameActual": "unbeautycam-social",
   "mode": "git-integration",
   "productionBranch": "main",
   "rootDirectory": "",
@@ -13,16 +13,17 @@
   "outputDirectory": "dist",
   "nodeVersion": "22.23.4",
   "origin": "https://social.unbeautycam.com",
-  "pagesHostname": null,
+  "pagesHostname": "unbeautycam-social.pages.dev",
   "customDomain": "social.unbeautycam.com",
   "dns": {
     "zone": "unbeautycam.com",
     "zoneId": null,
     "type": "CNAME",
     "name": "social",
-    "target": null,
+    "target": "unbeautycam-social.pages.dev",
     "proxied": true,
-    "ttl": 1
+    "ttl": 1,
+    "status": "pending: domain unbeautycam.com is NOT in this Cloudflare account (zones API returned 0); CNAME must be added at the actual DNS provider"
   },
   "deploymentMarkerPath": "/.well-known/deployment.json",
   "acceptance": {
@@ -30,5 +31,12 @@
     "verifiedCommit": null,
     "verifiedAt": null
   },
-  "liveConfigured": false
+  "liveConfigured": true,
+  "accountIdFromHandoff": "b36d081f07b8ad1544f5630b80695697",
+  "github": {
+    "owner": "unbeautycam",
+    "url": "https://github.com/unbeautycam/unbeautycam-social",
+    "pushedCommit": "8bc902210d6a1d5b630577136050a7b30de94cd3"
+  },
+  "verifiedAt": "2026-12-05T08:30:11.183Z"
 }
