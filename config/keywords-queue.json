@@ -385,43 +385,53 @@
     },
     {
       "id": "t039",
-      "status": "queued",
+      "status": "used",
       "keyword": "honest selfie guide",
       "title": "The Honest Selfie: A Practical Guide to Unedited Photos That Still Flatter",
       "angle": "Technique over tricks: posture, light, lens, expression",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-06",
+      "slug": "the-honest-selfie-a-practical-guide-to-unedited-photos-that-still-flatter"
     },
     {
       "id": "t040",
-      "status": "queued",
+      "status": "used",
       "keyword": "dating app verification photo",
       "title": "Dating Apps Now Verify Photos. Does It Work?",
       "angle": "Review of Tinder/Bumble/Hinge photo verification and its loopholes",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-06",
+      "slug": "dating-apps-now-verify-photos-does-it-work"
     },
     {
       "id": "t041",
-      "status": "queued",
+      "status": "used",
       "keyword": "body dysmorphia social media",
       "title": "Social Media and Body Dysmorphia: What the Research Says",
       "angle": "Careful, sourced summary of clinical findings",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-06",
+      "slug": "social-media-and-body-dysmorphia-what-the-research-says"
     },
     {
       "id": "t042",
-      "status": "queued",
+      "status": "used",
       "keyword": "real face app test",
       "title": "We Ran 10 Filtered Selfies Through an Un-Filter AI. Here's What Happened",
       "angle": "Product-led test article with honest limitations",
-      "intent": "transactional"
+      "intent": "transactional",
+      "usedAt": "2026-12-06",
+      "slug": "we-ran-10-filtered-selfies-through-an-un-filter-ai-here-is-what-happened"
     },
     {
       "id": "t043",
-      "status": "queued",
+      "status": "used",
       "keyword": "why filters look uncanny",
       "title": "Why Heavy Filters Trigger the Uncanny Valley",
       "angle": "Face perception science: why 'too perfect' reads as 'wrong'",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-06",
+      "slug": "why-heavy-filters-trigger-the-uncanny-valley"
     },
     {
       "id": "t044",
