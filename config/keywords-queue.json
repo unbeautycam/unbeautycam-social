@@ -485,43 +485,53 @@
     },
     {
       "id": "t049",
-      "status": "queued",
+      "status": "used",
       "keyword": "photo editing disclosure",
       "title": "Should Influencers Have to Disclose Filters?",
       "angle": "The ethics and emerging laws around edited-content labels",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-17",
+      "slug": "should-influencers-have-to-disclose-filters"
     },
     {
       "id": "t050",
-      "status": "queued",
+      "status": "used",
       "keyword": "first impression photos dating",
       "title": "You Have 0.1 Seconds: How First Impressions Form From Photos",
       "angle": "Thin-slicing research applied to dating profile pictures",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-17",
+      "slug": "you-have-0-1-seconds-how-first-impressions-form-from-photos"
     },
     {
       "id": "t051",
-      "status": "queued",
+      "status": "used",
       "keyword": "unfilter celebrity photo",
       "title": "What Happens When You Un-Filter a Red Carpet Photo",
       "angle": "Using fictional celebrity-style images to show retouching layers",
-      "intent": "transactional"
+      "intent": "transactional",
+      "usedAt": "2026-12-17",
+      "slug": "what-happens-when-you-un-filter-a-red-carpet-photo"
     },
     {
       "id": "t052",
-      "status": "queued",
+      "status": "used",
       "keyword": "self esteem teenagers filters",
       "title": "Filters and Teen Self-Esteem: A Guide for Parents",
       "angle": "Practical advice for parents of filter-native teens",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-17",
+      "slug": "filters-and-teen-self-esteem-a-guide-for-parents"
     },
     {
       "id": "t053",
-      "status": "queued",
+      "status": "used",
       "keyword": "reverse image search dating",
       "title": "Reverse Image Search and Other Ways to Verify a Match",
       "angle": "The verification toolkit: image search, video call, un-filter AI",
-      "intent": "transactional"
+      "intent": "transactional",
+      "usedAt": "2026-12-17",
+      "slug": "reverse-image-search-and-other-ways-to-verify-a-match"
     },
     {
       "id": "t054",
