@@ -435,43 +435,53 @@
     },
     {
       "id": "t044",
-      "status": "queued",
+      "status": "used",
       "keyword": "long distance relationship video call first meeting",
       "title": "Meeting Your Long-Distance Match for the First Time",
       "angle": "Managing expectations when you've only seen filtered photos",
-      "intent": "story"
+      "intent": "story",
+      "usedAt": "2026-12-16",
+      "slug": "meeting-your-long-distance-match-for-the-first-time"
     },
     {
       "id": "t045",
-      "status": "queued",
+      "status": "used",
       "keyword": "makeup vs filter",
       "title": "Makeup vs. Filters: Why We Accept One and Not the Other",
       "angle": "Philosophical angle on authenticity, effort and disclosure",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-16",
+      "slug": "makeup-vs-filters-why-we-accept-one-and-not-the-other"
     },
     {
       "id": "t046",
-      "status": "queued",
+      "status": "used",
       "keyword": "gen z filter use statistics",
       "title": "Gen Z Uses Filters Differently Than Millennials",
       "angle": "Generational attitudes toward editing and authenticity",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-16",
+      "slug": "gen-z-uses-filters-differently-than-millennials"
     },
     {
       "id": "t047",
-      "status": "queued",
+      "status": "used",
       "keyword": "how to take real photos",
       "title": "How Photographers Capture 'Real' Faces (and How You Can Too)",
       "angle": "85mm lenses, distance, natural light - lessons from portrait pros",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-16",
+      "slug": "how-photographers-capture-real-faces-and-how-you-can-too"
     },
     {
       "id": "t048",
-      "status": "queued",
+      "status": "used",
       "keyword": "instagram face same look",
       "title": "Instagram Face: Why Filters Converge on One Look",
       "angle": "The algorithmic beauty standard: high cheekbones, small nose, full lips",
-      "intent": "informational"
+      "intent": "informational",
+      "usedAt": "2026-12-16",
+      "slug": "instagram-face-why-filters-converge-on-one-look"
     },
     {
       "id": "t049",
